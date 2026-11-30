@@ -1053,3 +1053,7 @@ Observed RStudio results from the annual Definition A age-domain survey models. 
 | 2024 | 55+ | -4.0302 | -5.6492 | -2.4112 |
 
 All 15 point estimates agree within 0.0001 percentage points with the differences calculated from the four-decimal subgroup estimates, and each falls within its reported interval. Next RStudio checkpoint: save and verify the three age-group tables before proceeding to the predictor analysis.
+
+## Age-group results saved in RStudio, 2026-11-30
+
+The student reported successful read-back verification of `output/tables/nhis_age_results_2020_2022_2024.rds` under the local project root. R printed 15 rows in each named table: `women`, `men`, and `women_minus_men`. Next RStudio checkpoint: extend the all-adult unweighted binary predictor correlation screen to 2020 and 2022, using the known 2024 results as a reproduction check. Record pairwise-complete sample sizes with the correlations.
