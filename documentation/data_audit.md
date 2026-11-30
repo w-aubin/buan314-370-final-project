@@ -1005,3 +1005,27 @@ The student reported that the business contact confirmed 45–54 and 55+ as the 
 | 2024 | 55+ | 8812 | 1976 | 22.4240 | 22.0228 | 0.5537 | 20.9353 | 23.1103 |
 
 All 15 unweighted percentages match the displayed counts to four decimals. Across age bands there were 16,439 valid responses in 2020, 14,439 in 2022 and 17,025 in 2024. Compared with the annual totals for women with a valid strength response, 42, 38 and 25, respectively, lacked a usable age. The 2024 counts for the two youngest groups matched the previously audited 959 and 2,368. Next RStudio checkpoint: equivalent estimates for men by year and age.
+
+## Men's twice-weekly strengthening by confirmed age group, 2026-11-30
+
+Student-supplied RStudio output for men with valid age and Definition A strength responses in each annual survey design.
+
+| Year | Age group | Valid responses | Met threshold | Unweighted % | Weighted % | SE (pp) | 95% CI lower (%) | 95% CI upper (%) |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 2020 | 18–24 | 841 | 450 | 53.5077 | 52.0183 | 2.1937 | 47.7045 | 56.3321 |
+| 2020 | 25–34 | 2050 | 987 | 48.1463 | 45.2657 | 1.4846 | 42.3491 | 48.1824 |
+| 2020 | 35–44 | 2200 | 902 | 41.0000 | 38.3057 | 1.3095 | 35.7330 | 40.8784 |
+| 2020 | 45–54 | 2127 | 744 | 34.9788 | 32.5091 | 1.2782 | 29.9980 | 35.0201 |
+| 2020 | 55+ | 6803 | 1820 | 26.7529 | 24.8042 | 0.6232 | 23.5802 | 26.0283 |
+| 2022 | 18–24 | 832 | 430 | 51.6827 | 49.6922 | 1.9518 | 45.8543 | 53.5301 |
+| 2022 | 25–34 | 1822 | 851 | 46.7069 | 45.1489 | 1.3684 | 42.4605 | 47.8374 |
+| 2022 | 35–44 | 1884 | 781 | 41.4544 | 39.2525 | 1.2569 | 36.7831 | 41.7218 |
+| 2022 | 45–54 | 1733 | 595 | 34.3335 | 33.2706 | 1.2720 | 30.7714 | 35.7698 |
+| 2022 | 55+ | 5783 | 1456 | 25.1772 | 23.8280 | 0.6854 | 22.4816 | 25.1743 |
+| 2024 | 18–24 | 1001 | 520 | 51.9481 | 52.0672 | 1.8625 | 48.4064 | 55.7280 |
+| 2024 | 25–34 | 2157 | 1042 | 48.3078 | 46.4204 | 1.3436 | 43.7811 | 49.0596 |
+| 2024 | 35–44 | 2303 | 977 | 42.4229 | 40.3902 | 1.1509 | 38.1296 | 42.6507 |
+| 2024 | 45–54 | 2012 | 747 | 37.1272 | 35.8425 | 1.3067 | 33.2758 | 38.4093 |
+| 2024 | 55+ | 6965 | 1850 | 26.5614 | 26.0530 | 0.6807 | 24.7163 | 27.3898 |
+
+All 15 unweighted percentages equal 100 times the displayed numerator divided by its denominator to four decimal places. Age-group totals are 14,021 of 14,042 valid male responses in 2020, 12,054 of 12,073 in 2022, and 14,438 of 14,455 in 2024. The differences of 21, 19 and 17 are valid strength responses without a usable age. Next RStudio checkpoint: calculate design-based women-minus-men differences and 95% intervals within each age group and year.
