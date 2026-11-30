@@ -1233,3 +1233,7 @@ RStudio output for the first eligible observation in each annual fit. Values are
 | 2024 | 30 | 39.7313 | 11.0021 | 50.7335 | 50.7335 | 30 | −20.7335 |
 
 All equation predictions match R's predict() within the code's numerical tolerance. Displayed intermediate terms are rounded after calculation. Next RStudio checkpoint: generate and save the predicted-versus-actual and residual-versus-predicted figures using all rows in each annual fit.
+
+## Annual predicted-versus-actual duration figure reviewed, 2026-11-30
+
+The student's diagnostic table contained 4,715 rows in 2020, 4,192 in 2022 and 4,955 in 2024, matching the three fitted samples. The screenshot showed actual moderate minutes on the horizontal axis, predicted moderate minutes on the vertical axis, and a 45-degree equality line in each panel. Fitted values occupy a narrower range than observed durations. Many short sessions lie above the line and the longest reported sessions lie below it. The residual-versus-predicted figure awaits visual review.
