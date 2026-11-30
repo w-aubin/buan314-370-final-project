@@ -937,3 +937,14 @@ RStudio diagnostics from the separate annual survey designs:
 | 2022 | 27,651 | 52 | 623 | 0 | 4 | 18 | 571 |
 
 Both sample totals match the source files. The design degrees of freedom equal nested clusters minus strata in each year. Next checkpoint: compute separate annual all-adult valid-response estimates using Definition A. Previously audited frequency counts imply 9,345 of 30,525 valid responses meeting the threshold in 2020 and 7,932 of 26,553 in 2022. Survey-weighted results for these years are pending RStudio output.
+
+## Annual all-adult estimates under Definition A, 2026-11-30
+
+The student ran the annual survey-weighted calculation in RStudio. Both valid-response counts and both counts meeting the twice-weekly threshold match the previously audited raw frequencies.
+
+| Year | Valid responses | Met threshold | Unweighted % | Weighted % | SE (percentage points) | 95% CI lower (%) | 95% CI upper (%) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 2020 | 30,525 | 9,345 | 30.6143 | 31.0876 | 0.4220 | 30.2586 | 31.9165 |
+| 2022 | 26,553 | 7,932 | 29.8723 | 30.6356 | 0.4152 | 29.8202 | 31.4511 |
+
+Each estimate uses its annual valid-response survey design and a confidence interval based on the design degrees of freedom. Next RStudio checkpoint: estimate the same outcome separately for women and men in each year.
