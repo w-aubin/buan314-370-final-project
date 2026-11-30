@@ -1096,3 +1096,7 @@ Student-supplied RStudio output. For each year's valid paired sample, the sensit
 | 2024 | 360 | 300.0 | 10,687 | 10,535 | 152 | 0.3297 | 0.3390 | +0.0093 |
 
 The 2024 retained count and correlation reproduce the earlier sensitivity check. The largest absolute change is in 2022. All three retained correlations exceed the course's approximate absolute 0.20 screening benchmark. Next diagnostic: inspect the distribution of all valid paired durations by year with the two sensitivity cutoffs indicated.
+
+## Paired-duration plot reviewed, 2026-11-30
+
+The student's RStudio plot displays one panel per survey year on common axes. Moderate minutes per session run horizontally and vigorous minutes vertically. Dot size represents the unweighted count at a given duration pair. In each year the largest concentration lies near the lower-left corner. Smaller points extend beyond the annual cutoffs, including some pairs with long durations on both axes. In 2022 the dashed lines mark 360 moderate minutes and 263.4 vigorous minutes. The prior calculation quantified the combined effect of excluding cases beyond either line: 146 excluded, with Pearson r falling from 0.3854 to 0.3055. The plot alone does not isolate individual observations' influence. Next local checkpoint: save the diagnostic plot and predictor-screen tables in the RStudio project.
