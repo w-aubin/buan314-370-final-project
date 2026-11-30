@@ -1285,3 +1285,7 @@ All three illustrative cases specify weekly moderate activity. A reports less-th
 | 2024 | C | 61.74 | 0.6208 | FALSE |
 
 A and B share the numeric prediction in each year; B and C share the strength probability. The 2024 B predictions agree with the fitted-equation checkpoint within coefficient rounding. All scenario predictor values passed the specified range checks. Next local checkpoint: verify the saved case and model tables against the current R objects and preserve the three actual-row numeric checks.
+
+## Model output read-back verified, 2026-11-30
+
+The student's verification block completed and printed the expected counts. The saved scenario table has 9 rows, the numeric and strength coefficient tables have 3 annual rows each, the classification list contains 3 annual checks and the saved actual-respondent duration prediction check has 3 rows. The read-back comparisons passed against the corresponding in-session R objects. The next local checkpoint is to inventory R scripts, the processed NHIS file, and saved tables and figures before checking clean-session reproducibility.
