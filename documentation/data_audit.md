@@ -981,3 +981,27 @@ Student-supplied RStudio output for Definition B, which includes respondents rep
 | 2022 | 26,730 | 7,932 | 29.6745 | 30.4654 | 0.4153 | 29.6497 | 31.2810 | −0.1703 |
 
 The denominators increased by 227 and 177, respectively, matching the audited code-96 counts. Both numerators match Definition A. Differences are taken directly from R's full-precision comparison. The 2024 sensitivity output is recorded above. Next RStudio checkpoint: estimate twice-weekly strengthening among women by year and provisional age band under working Definition A.
+
+## Women’s twice-weekly strengthening by confirmed age group, 2026-11-30
+
+The student reported that the business contact confirmed 45–54 and 55+ as the last two groups. All five analysis bands match the confirmed boundaries. The student ran the Definition A age-domain estimates within each annual survey design. Age code 85 is in 55+. Unknown ages are excluded from these rows.
+
+| Year | Age group | Valid responses | Met threshold | Unweighted % | Weighted % | SE (pp) | 95% CI lower (%) | 95% CI upper (%) |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 2020 | 18–24 | 823 | 310 | 37.6671 | 37.5693 | 2.1688 | 33.3042 | 41.8343 |
+| 2020 | 25–34 | 2160 | 787 | 36.4352 | 34.9198 | 1.2515 | 32.4610 | 37.3786 |
+| 2020 | 35–44 | 2496 | 862 | 34.5353 | 31.0669 | 1.1189 | 28.8688 | 33.2650 |
+| 2020 | 45–54 | 2335 | 661 | 28.3084 | 25.7591 | 1.1076 | 23.5832 | 27.9350 |
+| 2020 | 55+ | 8625 | 1801 | 20.8812 | 19.4985 | 0.6356 | 18.2500 | 20.7470 |
+| 2022 | 18–24 | 839 | 331 | 39.4517 | 38.5782 | 1.8517 | 34.9375 | 42.2188 |
+| 2022 | 25–34 | 2028 | 666 | 32.8402 | 32.1073 | 1.2127 | 29.7249 | 34.4898 |
+| 2022 | 35–44 | 2228 | 659 | 29.5781 | 28.2735 | 1.0676 | 26.1762 | 30.3707 |
+| 2022 | 45–54 | 1982 | 549 | 27.6993 | 26.2784 | 1.1465 | 24.0261 | 28.5307 |
+| 2022 | 55+ | 7362 | 1589 | 21.5838 | 20.4051 | 0.5485 | 19.3277 | 21.4825 |
+| 2024 | 18–24 | 959 | 310 | 32.3253 | 30.9801 | 1.8007 | 27.4408 | 34.5195 |
+| 2024 | 25–34 | 2368 | 814 | 34.3750 | 31.7877 | 1.0638 | 29.6983 | 33.8771 |
+| 2024 | 35–44 | 2595 | 866 | 33.3719 | 32.1271 | 1.1601 | 29.8485 | 34.4057 |
+| 2024 | 45–54 | 2291 | 695 | 30.3361 | 29.8257 | 1.1350 | 27.5964 | 32.0549 |
+| 2024 | 55+ | 8812 | 1976 | 22.4240 | 22.0228 | 0.5537 | 20.9353 | 23.1103 |
+
+All 15 unweighted percentages match the displayed counts to four decimals. Across age bands there were 16,439 valid responses in 2020, 14,439 in 2022 and 17,025 in 2024. Compared with the annual totals for women with a valid strength response, 42, 38 and 25, respectively, lacked a usable age. The 2024 counts for the two youngest groups matched the previously audited 959 and 2,368. Next RStudio checkpoint: equivalent estimates for men by year and age.
