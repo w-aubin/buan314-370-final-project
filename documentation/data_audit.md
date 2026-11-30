@@ -1186,3 +1186,7 @@ Student-supplied unweighted RStudio output for women with valid paired durations
 | 2024 | 300 | 240 | 4,955 | 4,882 | 73 | 0.2995 | 0.3366 | +0.0371 |
 
 All full counts match the women's duration screen. Each retained correlation exceeds the approximate 0.20 course screening benchmark. Next local checkpoint: save and verify the women's duration screen and sensitivity tables.
+
+## Women's duration tables saved in RStudio, 2026-11-30
+
+The student confirmed the local project file `output/tables/nhis_women_duration_2020_2022_2024.rds`. The read-back tables `paired_duration` and `duration_sensitivity` each contained three rows. Next exploratory RStudio checkpoint: compare recorded age with each candidate session-duration outcome separately among women with valid age and duration in that year, without requiring a response for the other duration. Record sample sizes and unweighted Pearson correlations. Recorded age 85 represents ages 85 and older.
