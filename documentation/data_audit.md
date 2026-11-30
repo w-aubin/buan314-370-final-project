@@ -911,3 +911,18 @@ Method: survey::svymean on subset of the 2024 survey design with nonmissing temp
 ## Approved temporary code-96 sensitivity analysis — 2026-11-30
 
 Student explicitly approved an exploratory comparison of two definitions of twice-weekly muscle-strengthening participation using the validated 2024 annual design. A retains the previously approved definition (2–28=1; 0,1,94=0; 95–99=NA). B differs only by treating 96 (unable) as 0; 95,97–99 remain NA. Expected valid counts A=31,510 and B=31,668 (158 additional records). Compare weighted proportions, unweighted proportions, standard errors, confidence intervals and percentage-point difference using temporary design objects and survey::svymean. No final recode, saved dataset change, model fit, or sensitivity result has been approved or observed yet. Code 96 treatment is an analytical assumption, not proof of exact exercise frequency or demand for programming.
+
+## 2024 NHIS results recorded from RStudio, 2026-11-30
+
+Outcome: reported muscle-strengthening activity at least twice per week. Annual design: WTFA_A weights, PSTRAT strata, PPSU clusters nested within strata. A counts codes 2–28 as meeting the threshold and 0, 1 and 94 as below it. B also counts 96 (unable) as below the threshold. The sex-specific estimates use A.
+
+| Population and definition | Valid responses | Unweighted % | Weighted % | SE (percentage points) | 95% CI (%) |
+|---|---:|---:|---:|---:|---:|
+| All adults, A | 31,510 | 31.14249 | 32.05542 | 0.3950906 | 31.27952 to 32.83133 |
+| All adults, B | 31,668 | 30.9871 | 31.9156 | 0.3934 | 31.1431 to 32.6882 |
+| Women, A | 17,050 | — | 27.5612 | — | 26.6250 to 28.4974 |
+| Men, A | 14,455 | — | 36.8163 | — | 35.7344 to 37.8983 |
+
+Including code 96 added 158 respondents. The weighted difference B minus A was −0.1398007 percentage points. Women minus all adults under A was approximately −4.49 percentage points. The direct survey-weighted women-minus-men contrast was −9.2551 percentage points (95% CI −10.5587 to −7.9516). The two sex groups contributed 31,505 of the 31,510 valid A responses. Dashes mark statistics absent from the pasted subgroup output.
+
+Next RStudio checkpoint: validate the separate 2020 and 2022 survey designs before calculating comparable annual estimates. The student requested completing the R analyses before drafting or discussing the report. Definition A remains the working definition.
