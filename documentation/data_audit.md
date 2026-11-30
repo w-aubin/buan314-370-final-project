@@ -1116,3 +1116,24 @@ Student-supplied counts from the annual Definition A valid strength-response sam
 | 2024 | 31,510 | 31,109 | 401 | 21,415 | 9,694 |
 
 For each year, the two outcome counts sum to the common sample, and that sample plus those missing one or both predictors equals the valid strength-response total. Next RStudio checkpoint: tabulate the common sample by both weekly activity indicators and the strength outcome.
+
+## Weekly aerobic activity combinations and twice-weekly strengthening, 2026-11-30
+
+Student-supplied annual unweighted sample results for adults with valid responses for all three activity measures. Each group label refers to meeting the at-least-weekly threshold for the indicated aerobic activities.
+
+| Year | Weekly aerobic activity | Respondents | Met strength threshold | Unweighted % |
+|---|---|---:|---:|---:|
+| 2020 | Neither | 8,749 | 524 | 5.99 |
+| 2020 | Moderate only | 12,363 | 3,095 | 25.03 |
+| 2020 | Vigorous only | 653 | 332 | 50.84 |
+| 2020 | Both | 8,337 | 5,265 | 63.15 |
+| 2022 | Neither | 8,051 | 416 | 5.17 |
+| 2022 | Moderate only | 10,382 | 2,610 | 25.14 |
+| 2022 | Vigorous only | 506 | 235 | 46.44 |
+| 2022 | Both | 7,318 | 4,581 | 62.60 |
+| 2024 | Neither | 9,342 | 467 | 5.00 |
+| 2024 | Moderate only | 12,529 | 3,370 | 26.90 |
+| 2024 | Vigorous only | 570 | 281 | 49.30 |
+| 2024 | Both | 8,668 | 5,576 | 64.33 |
+
+All 12 percentages match the displayed counts to two decimal places. Respondents and strength-threshold counts sum to 30,102 and 9,216 in 2020, 26,257 and 7,842 in 2022, and 31,109 and 9,694 in 2024. Next: estimate the weighted percentage meeting the strength threshold among women within each of these four activity groups and years.
