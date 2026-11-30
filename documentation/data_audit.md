@@ -1174,3 +1174,15 @@ Student-supplied RStudio output for women in each full annual sample (SEX_A = 2)
 | 2024 | 17,639 | 12,031 | 5,190 | 4,955 | 28.09 | 0.2994949 |
 
 All paired percentages reproduce from the counts, and each paired count is within both marginal totals. All correlations exceed the course's approximate absolute 0.20 screening benchmark for this eligible subgroup. Next: repeat the annual 99th-percentile sensitivity check within women's paired samples.
+
+## Women's annual duration sensitivity to long sessions, 2026-11-30
+
+Student-supplied unweighted RStudio output for women with valid paired durations. Cutoffs are year-specific 99th percentiles within each paired sample. The retained sample meets both cutoffs. Changes in Pearson r are R's reported differences calculated before rounding.
+
+| Year | Moderate cutoff (min) | Vigorous cutoff (min) | Full N | Retained N | Excluded N | Full r | Retained r | Change in r |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2020 | 240 | 180 | 4,715 | 4,652 | 63 | 0.2903 | 0.3188 | +0.0286 |
+| 2022 | 300 | 240 | 4,192 | 4,146 | 46 | 0.3499 | 0.2889 | −0.0611 |
+| 2024 | 300 | 240 | 4,955 | 4,882 | 73 | 0.2995 | 0.3366 | +0.0371 |
+
+All full counts match the women's duration screen. Each retained correlation exceeds the approximate 0.20 course screening benchmark. Next local checkpoint: save and verify the women's duration screen and sensitivity tables.
