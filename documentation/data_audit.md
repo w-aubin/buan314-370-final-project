@@ -1104,3 +1104,15 @@ The student's RStudio plot displays one panel per survey year on common axes. Mo
 ## Predictor-screen outputs saved in RStudio, 2026-11-30
 
 The student reported the saved plot at `output/figures/nhis_duration_pairs_by_year.png` and verified the read-back of `output/tables/nhis_predictor_screens.rds`. Table row counts were 6 for `weekly_activity`, 3 for `paired_duration`, and 3 for `duration_sensitivity`. Next RStudio checkpoint: for each annual valid strength-response sample, count respondents with both aerobic frequency predictors available and tabulate the two strength outcome classes in that common sample.
+
+## Common sample for weekly aerobic activity predictors, 2026-11-30
+
+Student-supplied counts from the annual Definition A valid strength-response samples. Both weekly activity predictors are available when each frequency is coded 0–28 or 94. Counts are unweighted.
+
+| Year | Valid strength responses | Both predictors available | Missing one or both predictors | Below threshold in common sample | Met threshold in common sample |
+|---|---:|---:|---:|---:|---:|
+| 2020 | 30,525 | 30,102 | 423 | 20,886 | 9,216 |
+| 2022 | 26,553 | 26,257 | 296 | 18,415 | 7,842 |
+| 2024 | 31,510 | 31,109 | 401 | 21,415 | 9,694 |
+
+For each year, the two outcome counts sum to the common sample, and that sample plus those missing one or both predictors equals the valid strength-response total. Next RStudio checkpoint: tabulate the common sample by both weekly activity indicators and the strength outcome.
