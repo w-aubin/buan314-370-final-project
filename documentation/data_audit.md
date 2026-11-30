@@ -1084,3 +1084,15 @@ Student-reported unweighted Pearson correlations between minutes per moderate ac
 | 2024 | 10,687 | 0.3297101 |
 
 The 2024 pair count and coefficient reproduce the earlier result. All three exceed the course's approximate absolute correlation benchmark of 0.20. Next checkpoint: calculate the unweighted correlations again after temporarily excluding paired records above either year-specific 99th-percentile duration cutoff.
+
+## Annual duration upper-tail sensitivity, 2026-11-30
+
+Student-supplied RStudio output. For each year's valid paired sample, the sensitivity calculation retained both session durations at or below their respective 99th percentiles. Counts removed are the differences between full and retained N.
+
+| Year | Moderate cutoff (minutes) | Vigorous cutoff (minutes) | Full N | Retained N | Removed N | Full r | Retained r | Change in r |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2020 | 300 | 240.0 | 10,120 | 9,968 | 152 | 0.3497 | 0.3254 | −0.0243 |
+| 2022 | 360 | 263.4 | 8,962 | 8,816 | 146 | 0.3854 | 0.3055 | −0.0799 |
+| 2024 | 360 | 300.0 | 10,687 | 10,535 | 152 | 0.3297 | 0.3390 | +0.0093 |
+
+The 2024 retained count and correlation reproduce the earlier sensitivity check. The largest absolute change is in 2022. All three retained correlations exceed the course's approximate absolute 0.20 screening benchmark. Next diagnostic: inspect the distribution of all valid paired durations by year with the two sensitivity cutoffs indicated.
