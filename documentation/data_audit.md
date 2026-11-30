@@ -1158,3 +1158,7 @@ Student-supplied RStudio estimates from the annual Definition A survey designs, 
 | 2024 | Both | 3983 | 2463 | 61.8378 | 62.0259 | 0.9617 | 60.1371 | 63.9147 |
 
 Each group's denominator and numerator fit within the corresponding all-adult counts. All 12 unweighted percentages reproduce to four decimal places, and each weighted estimate lies inside its reported interval. Across the four groups, the annual counts (valid, met threshold) are 2020 (16,260, 4,361), 2022 (14,335, 3,771), and 2024 (16,854, 4,616). Next local checkpoint: save the three joint-sample and activity-group tables and verify their read-back.
+
+## Activity-group tables saved in RStudio, 2026-11-30
+
+The student confirmed the local project file `output/tables/nhis_activity_groups_2020_2022_2024.rds` and printed its read-back counts: `joint_sample` 3 rows, `all_adult_groups` 12 rows and `women_groups` 12 rows. Next RStudio checkpoint: quantify, within each year's full female sample, the availability of moderate and vigorous session duration and their unweighted paired correlation. Both durations remain candidate numeric outcomes.
