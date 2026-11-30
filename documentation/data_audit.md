@@ -948,3 +948,16 @@ The student ran the annual survey-weighted calculation in RStudio. Both valid-re
 | 2022 | 26,553 | 7,932 | 29.8723 | 30.6356 | 0.4152 | 29.8202 | 31.4511 |
 
 Each estimate uses its annual valid-response survey design and a confidence interval based on the design degrees of freedom. Next RStudio checkpoint: estimate the same outcome separately for women and men in each year.
+
+## 2020 and 2022 strength-training estimates by sex, 2026-11-30
+
+RStudio output for the annual Definition A valid-response designs, with women selected by SEX_A = 2 and men by SEX_A = 1.
+
+| Year | Group | Valid responses | Met threshold | Unweighted % | Weighted % | SE (percentage points) | 95% CI lower (%) | 95% CI upper (%) |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 2020 | Women | 16,481 | 4,432 | 26.8916 | 27.0569 | 0.5227 | 26.0302 | 28.0837 |
+| 2020 | Men | 14,042 | 4,912 | 34.9808 | 35.4081 | 0.5666 | 34.2952 | 36.5211 |
+| 2022 | Women | 14,477 | 3,808 | 26.3038 | 26.6284 | 0.4760 | 25.6935 | 27.5633 |
+| 2022 | Men | 12,073 | 4,123 | 34.1506 | 34.8718 | 0.5604 | 33.7710 | 35.9726 |
+
+The two groups account for 30,523 of 30,525 valid responses in 2020 and 26,550 of 26,553 in 2022. One respondent meeting the strength threshold in each year falls outside the two selected sex codes. The rounded weighted estimates imply women-minus-men differences of −8.3512 and −8.2434 percentage points, respectively. Direct design-based contrast intervals are pending.
