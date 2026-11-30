@@ -1162,3 +1162,15 @@ Each group's denominator and numerator fit within the corresponding all-adult co
 ## Activity-group tables saved in RStudio, 2026-11-30
 
 The student confirmed the local project file `output/tables/nhis_activity_groups_2020_2022_2024.rds` and printed its read-back counts: `joint_sample` 3 rows, `all_adult_groups` 12 rows and `women_groups` 12 rows. Next RStudio checkpoint: quantify, within each year's full female sample, the availability of moderate and vigorous session duration and their unweighted paired correlation. Both durations remain candidate numeric outcomes.
+
+## Women's annual paired exercise-duration screen, 2026-11-30
+
+Student-supplied RStudio output for women in each full annual sample (SEX_A = 2). Valid session durations are 1–720 minutes. Coverage is the unweighted percentage of all women in that year with both valid durations. Pearson r uses only those pairs.
+
+| Year | Women | Valid moderate | Valid vigorous | Paired N | Paired % | Pearson r |
+|---|---:|---:|---:|---:|---:|---:|
+| 2020 | 17,045 | 11,650 | 4,969 | 4,715 | 27.66 | 0.2902551 |
+| 2022 | 15,050 | 10,067 | 4,399 | 4,192 | 27.85 | 0.3499219 |
+| 2024 | 17,639 | 12,031 | 5,190 | 4,955 | 28.09 | 0.2994949 |
+
+All paired percentages reproduce from the counts, and each paired count is within both marginal totals. All correlations exceed the course's approximate absolute 0.20 screening benchmark for this eligible subgroup. Next: repeat the annual 99th-percentile sensitivity check within women's paired samples.
