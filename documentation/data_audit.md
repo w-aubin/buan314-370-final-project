@@ -1100,3 +1100,7 @@ The 2024 retained count and correlation reproduce the earlier sensitivity check.
 ## Paired-duration plot reviewed, 2026-11-30
 
 The student's RStudio plot displays one panel per survey year on common axes. Moderate minutes per session run horizontally and vigorous minutes vertically. Dot size represents the unweighted count at a given duration pair. In each year the largest concentration lies near the lower-left corner. Smaller points extend beyond the annual cutoffs, including some pairs with long durations on both axes. In 2022 the dashed lines mark 360 moderate minutes and 263.4 vigorous minutes. The prior calculation quantified the combined effect of excluding cases beyond either line: 146 excluded, with Pearson r falling from 0.3854 to 0.3055. The plot alone does not isolate individual observations' influence. Next local checkpoint: save the diagnostic plot and predictor-screen tables in the RStudio project.
+
+## Predictor-screen outputs saved in RStudio, 2026-11-30
+
+The student reported the saved plot at `output/figures/nhis_duration_pairs_by_year.png` and verified the read-back of `output/tables/nhis_predictor_screens.rds`. Table row counts were 6 for `weekly_activity`, 3 for `paired_duration`, and 3 for `duration_sensitivity`. Next RStudio checkpoint: for each annual valid strength-response sample, count respondents with both aerobic frequency predictors available and tabulate the two strength outcome classes in that common sample.
