@@ -970,3 +970,14 @@ The two groups account for 30,523 of 30,525 valid responses in 2020 and 26,550 o
 | 2022 | −8.2434 | −9.4708 | −7.0160 |
 
 The student used separate annual Definition A survey designs restricted to SEX_A codes 1 and 2. Each point estimate agrees with the difference between the corresponding weighted subgroup percentages at the displayed precision. Intervals are from the annual survey-weighted models. Next RStudio checkpoint: run the all-adult code-96 sensitivity calculation for both earlier years.
+
+## All-adult code-96 sensitivity results for 2020 and 2022, 2026-11-30
+
+Student-supplied RStudio output for Definition B, which includes respondents reporting “unable” (code 96) as below twice weekly.
+
+| Year | Valid responses | Met threshold | Unweighted % | Weighted % | SE (pp) | 95% CI lower (%) | 95% CI upper (%) | B minus A (pp) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2020 | 30,752 | 9,345 | 30.3883 | 30.8905 | 0.4206 | 30.0643 | 31.7166 | −0.1971 |
+| 2022 | 26,730 | 7,932 | 29.6745 | 30.4654 | 0.4153 | 29.6497 | 31.2810 | −0.1703 |
+
+The denominators increased by 227 and 177, respectively, matching the audited code-96 counts. Both numerators match Definition A. Differences are taken directly from R's full-precision comparison. The 2024 sensitivity output is recorded above. Next RStudio checkpoint: estimate twice-weekly strengthening among women by year and provisional age band under working Definition A.
