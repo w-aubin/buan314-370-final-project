@@ -1057,3 +1057,18 @@ All 15 point estimates agree within 0.0001 percentage points with the difference
 ## Age-group results saved in RStudio, 2026-11-30
 
 The student reported successful read-back verification of `output/tables/nhis_age_results_2020_2022_2024.rds` under the local project root. R printed 15 rows in each named table: `women`, `men`, and `women_minus_men`. Next RStudio checkpoint: extend the all-adult unweighted binary predictor correlation screen to 2020 and 2022, using the known 2024 results as a reproduction check. Record pairwise-complete sample sizes with the correlations.
+
+## Annual unweighted activity predictor screen, 2026-11-30
+
+The student screened weekly moderate and vigorous activity separately against twice-weekly strengthening (Definition A). Each row uses respondents with valid responses for that pair.
+
+| Year | Predictor (at least weekly) | Paired respondents | Pearson r |
+|---|---|---:|---:|
+| 2020 | Moderate activity | 30,262 | 0.3147249 |
+| 2020 | Vigorous activity | 30,285 | 0.4482007 |
+| 2022 | Moderate activity | 26,353 | 0.3378182 |
+| 2022 | Vigorous activity | 26,402 | 0.4516722 |
+| 2024 | Moderate activity | 31,238 | 0.3486380 |
+| 2024 | Vigorous activity | 31,315 | 0.4517252 |
+
+Both 2024 rows reproduce the earlier pair counts and correlations. All six absolute correlations exceed the course screening benchmark of approximately 0.20. Next RStudio checkpoint: screen the separately reported moderate and vigorous bout durations within each full annual sample, retaining respondents with 1–720 minutes for both fields.
