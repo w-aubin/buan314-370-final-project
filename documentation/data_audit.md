@@ -1029,3 +1029,27 @@ Student-supplied RStudio output for men with valid age and Definition A strength
 | 2024 | 55+ | 6965 | 1850 | 26.5614 | 26.0530 | 0.6807 | 24.7163 | 27.3898 |
 
 All 15 unweighted percentages equal 100 times the displayed numerator divided by its denominator to four decimal places. Age-group totals are 14,021 of 14,042 valid male responses in 2020, 12,054 of 12,073 in 2022, and 14,438 of 14,455 in 2024. The differences of 21, 19 and 17 are valid strength responses without a usable age. Next RStudio checkpoint: calculate design-based women-minus-men differences and 95% intervals within each age group and year.
+
+## Annual women-minus-men differences within age groups, 2026-11-30
+
+Observed RStudio results from the annual Definition A age-domain survey models. Differences and pointwise 95% confidence limits are expressed in percentage points.
+
+| Year | Age group | Women minus men | Lower 95% limit | Upper 95% limit |
+|---|---|---:|---:|---:|
+| 2020 | 18–24 | -14.4490 | -20.3775 | -8.5206 |
+| 2020 | 25–34 | -10.3459 | -14.1336 | -6.5582 |
+| 2020 | 35–44 | -7.2388 | -10.7037 | -3.7739 |
+| 2020 | 45–54 | -6.7500 | -10.0249 | -3.4751 |
+| 2020 | 55+ | -5.3057 | -6.9416 | -3.6699 |
+| 2022 | 18–24 | -11.1140 | -16.2074 | -6.0206 |
+| 2022 | 25–34 | -13.0416 | -16.6972 | -9.3860 |
+| 2022 | 35–44 | -10.9790 | -14.1140 | -7.8441 |
+| 2022 | 45–54 | -6.9922 | -10.2450 | -3.7394 |
+| 2022 | 55+ | -3.4229 | -4.9383 | -1.9075 |
+| 2024 | 18–24 | -21.0871 | -26.2234 | -15.9507 |
+| 2024 | 25–34 | -14.6327 | -17.9704 | -11.2950 |
+| 2024 | 35–44 | -8.2631 | -11.2219 | -5.3042 |
+| 2024 | 45–54 | -6.0169 | -9.3354 | -2.6983 |
+| 2024 | 55+ | -4.0302 | -5.6492 | -2.4112 |
+
+All 15 point estimates agree within 0.0001 percentage points with the differences calculated from the four-decimal subgroup estimates, and each falls within its reported interval. Next RStudio checkpoint: save and verify the three age-group tables before proceeding to the predictor analysis.
