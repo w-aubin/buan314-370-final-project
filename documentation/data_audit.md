@@ -1190,3 +1190,18 @@ All full counts match the women's duration screen. Each retained correlation exc
 ## Women's duration tables saved in RStudio, 2026-11-30
 
 The student confirmed the local project file `output/tables/nhis_women_duration_2020_2022_2024.rds`. The read-back tables `paired_duration` and `duration_sensitivity` each contained three rows. Next exploratory RStudio checkpoint: compare recorded age with each candidate session-duration outcome separately among women with valid age and duration in that year, without requiring a response for the other duration. Record sample sizes and unweighted Pearson correlations. Recorded age 85 represents ages 85 and older.
+
+## Recorded age and session duration among women, 2026-11-30
+
+The student supplied unweighted Pearson correlations using each activity's own valid duration responses (1–720 minutes) and recorded ages 18–85, with 85 representing 85 and older. The unknown-age counts below are calculated by subtracting the age-and-duration count from the previously verified valid-duration count for each activity.
+
+| Year | Activity | Valid age and duration | Valid duration with unknown age | Pearson r |
+|---|---|---:|---:|---:|
+| 2020 | Moderate | 11,622 | 28 | −0.0302 |
+| 2020 | Vigorous | 4,958 | 11 | +0.0525 |
+| 2022 | Moderate | 10,040 | 27 | −0.0471 |
+| 2022 | Vigorous | 4,389 | 10 | +0.0208 |
+| 2024 | Moderate | 12,013 | 18 | −0.0527 |
+| 2024 | Vigorous | 5,179 | 11 | +0.0284 |
+
+All six counts reconcile with the annual duration screen. Absolute correlations range from 0.0208 to 0.0527, below the course's approximate 0.20 screening benchmark. The separate moderate–vigorous duration pairing passed that benchmark each year. The direction of the candidate numeric regression remains a student decision.
