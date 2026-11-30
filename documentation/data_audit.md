@@ -1255,3 +1255,15 @@ Student-reported ordinary least squares fits of Definition A twice-weekly streng
 | 2024 | 16,854 | 0.0443 | 0.2041 | 0.3723 | 0.2301 | 27.3882 | 27.3882 |
 
 The three denominators and observed percentages reproduce the annual women's activity-group totals. Mean fitted equals observed to printed precision. Next RStudio checkpoint: examine fitted probability ranges and out-of-range counts/shares, cross-tabulate classifications at 0.50, and compare in-sample accuracy with the majority-class baseline.
+
+## Annual women's strength model classification checks, 2026-11-30
+
+Unweighted in-sample results at the 0.50 cutoff. Positive class: meeting the twice-weekly strengthening threshold. Baseline: predict below threshold for everyone.
+
+| Year | True below | Actual met, predicted below | Actual below, predicted met | True met | Min fitted probability | Max fitted probability | Outside [0,1] N (%) | Accuracy % | Baseline % | Gain (pp) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2020 | 10,373 | 2,014 | 1,526 | 2,347 | 0.0552 | 0.6099 | 0 (0%) | 78.2288 | 73.1796 | 5.0492 |
+| 2022 | 9,203 | 1,712 | 1,361 | 2,059 | 0.0432 | 0.6001 | 0 (0%) | 78.5630 | 73.6938 | 4.8692 |
+| 2024 | 10,718 | 2,153 | 1,520 | 2,463 | 0.0443 | 0.6208 | 0 (0%) | 78.2070 | 72.6118 | 5.5951 |
+
+The cell totals reproduce each year's fitted N and the earlier weekly-activity tables. Only the group weekly in both aerobic activities was classified as meeting the threshold. In 2024 the model identified 2,463 of the 4,616 actual positives (53.36%). Next: apply the two fitted models to three illustrative profiles for Part 8.4, check predictor ranges and save the predictions locally.
