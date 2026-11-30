@@ -890,3 +890,20 @@ Student supplied the actual RStudio output of `print(nhis24_design)` following c
 Student reported actual R output for the full 2024 annual design: 32,629 observations; 52 strata; 662 distinct stratum/PSU pairs; 0 single-PSU strata; minimum 5 and maximum 20 PSUs per stratum; survey design degrees of freedom 610 (662 - 52). These confirm the expected annual design structure. No full-design singleton strata observed; domain analyses may still need separate variance checks. No saved data modified and no weighted estimates calculated yet.
 
 Next: use the previously student-approved preliminary binary definition for strength training at least twice weekly (STRFREQW_A 2–28 = 1; 0, 1, 94 = 0; 95–99 = excluded from this estimate). Compute the first 2024 annual weighted proportion among adults with valid responses using a temporary survey design variable and survey::svymean, and compare against the unweighted valid-response proportion. Code 96 (unable) remains excluded under the approved preliminary definition; this is a valid-response estimand, not necessarily the official all-adult guideline prevalence. Consider sensitivity to including unable as no before finalizing. No final model or saved recode authorized by this calculation.
+
+## First 2024 survey-weighted strengthening estimate — 2026-11-30
+
+Student supplied actual RStudio results from the validated annual survey design (survey 4.5), temporary binary variable strength_twice_weekly, and valid-response domain. Previously approved exploratory coding: STRFREQW_A 2–28 = 1; 0, 1, 94 = 0; 95–99 = NA. Results:
+
+| Statistic | Observed result |
+|---|---:|
+| Valid responses | 31,510 |
+| Excluded special responses | 1,119 |
+| Unweighted percentage | 31.14249% |
+| Survey-weighted percentage | 32.05542% |
+| Standard error (percentage points) | 0.3950906 |
+| 95% CI lower (%) | 31.27952 |
+| 95% CI upper (%) | 32.83133 |
+| Weighted minus unweighted (percentage points) | 0.91293 |
+
+Method: survey::svymean on subset of the 2024 survey design with nonmissing temporary binary outcome; confidence interval from confint with survey::degf of the valid-response design. This is an exploratory valid-response estimate, not a claim of official all-adult prevalence. Code 96 (unable) is excluded under the approved definition, alongside extreme and nonresponse codes. The weighted/unweighted difference is descriptive, not a significance test. No saved data modified or final model fitted. Next: request student approval for a temporary sensitivity comparison including code 96 as below twice weekly while leaving all other special responses excluded. No final recode or overwrite authorized by this proposal. A numbered reproduction script for the weighted analysis still needs to be created after the definition is settled.
