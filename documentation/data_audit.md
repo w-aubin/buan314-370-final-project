@@ -1289,3 +1289,9 @@ A and B share the numeric prediction in each year; B and C share the strength pr
 ## Model output read-back verified, 2026-11-30
 
 The student's verification block completed and printed the expected counts. The saved scenario table has 9 rows, the numeric and strength coefficient tables have 3 annual rows each, the classification list contains 3 annual checks and the saved actual-respondent duration prediction check has 3 rows. The read-back comparisons passed against the corresponding in-session R objects. The next local checkpoint is to inventory R scripts, the processed NHIS file, and saved tables and figures before checking clean-session reproducibility.
+
+## Local reproducibility inventory, 2026-11-30
+
+The student's local inventory showed one R script, `scripts/01_harmonize_nhis.R`, the processed three-year NHIS RDS present, and 12 saved analysis outputs (9 RDS files and 3 PNG figures). Script 01 produces the processed data. The inventory identified a gap in saved analysis scripts for downstream results.
+
+Added `scripts/02_nhis_age_tables.R` to reconstruct the three age tables from the processed file using the approved annual survey design, Definition A and confirmed age bands. When the age RDS already exists, script 02 compares the rebuilt tables with it and reports any difference. A clean R process on the student's local data has yet to verify this script. Screens, activity groups, duration and classification models, scenarios and figures still require reproduction coverage.
