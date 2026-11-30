@@ -1243,3 +1243,15 @@ The student's diagnostic table contained 4,715 rows in 2020, 4,192 in 2022 and 4
 The student supplied the residual-versus-predicted screenshot for the three annual women's duration regressions. The densest clusters are at lower fitted values near the zero-error line. In each panel, some positive residuals extend several hundred minutes above zero. Some of the higher fitted values have large negative residuals. Positive residuals indicate underprediction of actual moderate-session minutes. Both numeric-model diagnostic figures have now been visually reviewed.
 
 Next RStudio checkpoint: fit a separate unweighted linear probability model in each annual female common sample. Use twice-weekly strengthening under Definition A as the binary outcome and weekly moderate and vigorous activity as two additive predictors. Both predictors are expected to have positive associations given the observed group percentages. Check annual sample sizes, fitted coefficients, and mean predictions against observed proportions before assessing classification.
+
+## Annual women's strength-training linear probability models, 2026-11-30
+
+Student-reported ordinary least squares fits of Definition A twice-weekly strengthening (0/1) on two additive indicators for at-least-weekly moderate and vigorous activity. Each annual fit uses women with valid values on all three items. Coefficients are on the probability scale. Observed and predicted percentages are unweighted and in-sample.
+
+| Year | N | Intercept | Moderate weekly | Vigorous weekly | R-squared | Observed % | Mean predicted % |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 2020 | 16,260 | 0.0552 | 0.1710 | 0.3836 | 0.2191 | 26.8204 | 26.8204 |
+| 2022 | 14,335 | 0.0432 | 0.1938 | 0.3631 | 0.2240 | 26.3062 | 26.3062 |
+| 2024 | 16,854 | 0.0443 | 0.2041 | 0.3723 | 0.2301 | 27.3882 | 27.3882 |
+
+The three denominators and observed percentages reproduce the annual women's activity-group totals. Mean fitted equals observed to printed precision. Next RStudio checkpoint: examine fitted probability ranges and out-of-range counts/shares, cross-tabulate classifications at 0.50, and compare in-sample accuracy with the majority-class baseline.
