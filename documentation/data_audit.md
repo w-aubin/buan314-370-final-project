@@ -961,3 +961,12 @@ RStudio output for the annual Definition A valid-response designs, with women se
 | 2022 | Men | 12,073 | 4,123 | 34.1506 | 34.8718 | 0.5604 | 33.7710 | 35.9726 |
 
 The two groups account for 30,523 of 30,525 valid responses in 2020 and 26,550 of 26,553 in 2022. One respondent meeting the strength threshold in each year falls outside the two selected sex codes. The rounded weighted estimates imply women-minus-men differences of −8.3512 and −8.2434 percentage points, respectively. Direct design-based contrast intervals are pending.
+
+## Annual women-minus-men contrasts verified in RStudio, 2026-11-30
+
+| Survey year | Women minus men (percentage points) | 95% CI lower (pp) | 95% CI upper (pp) |
+|---|---:|---:|---:|
+| 2020 | −8.3512 | −9.7190 | −6.9834 |
+| 2022 | −8.2434 | −9.4708 | −7.0160 |
+
+The student used separate annual Definition A survey designs restricted to SEX_A codes 1 and 2. Each point estimate agrees with the difference between the corresponding weighted subgroup percentages at the displayed precision. Intervals are from the annual survey-weighted models. Next RStudio checkpoint: run the all-adult code-96 sensitivity calculation for both earlier years.
