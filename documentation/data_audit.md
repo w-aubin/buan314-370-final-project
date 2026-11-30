@@ -1072,3 +1072,15 @@ The student screened weekly moderate and vigorous activity separately against tw
 | 2024 | Vigorous activity | 31,315 | 0.4517252 |
 
 Both 2024 rows reproduce the earlier pair counts and correlations. All six absolute correlations exceed the course screening benchmark of approximately 0.20. Next RStudio checkpoint: screen the separately reported moderate and vigorous bout durations within each full annual sample, retaining respondents with 1–720 minutes for both fields.
+
+## Annual exercise-duration correlations, 2026-11-30
+
+Student-reported unweighted Pearson correlations between minutes per moderate activity session (MODMIN_A) and minutes per vigorous activity session (VIGMIN_A), among respondents with both durations in 1–720 minutes.
+
+| Year | Valid pairs | Pearson r |
+|---|---:|---:|
+| 2020 | 10,120 | 0.3496862 |
+| 2022 | 8,962 | 0.3853997 |
+| 2024 | 10,687 | 0.3297101 |
+
+The 2024 pair count and coefficient reproduce the earlier result. All three exceed the course's approximate absolute correlation benchmark of 0.20. Next checkpoint: calculate the unweighted correlations again after temporarily excluding paired records above either year-specific 99th-percentile duration cutoff.
