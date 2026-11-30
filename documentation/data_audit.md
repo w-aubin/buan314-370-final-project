@@ -1221,3 +1221,15 @@ Student-reported unweighted ordinary least squares fits of moderate minutes per 
 | 2024 | 4,955 | 39.7313 | 0.3667 | 0.0897 | 51.7849 |
 
 Annual sample counts and R-squared values agree with the earlier paired counts and squared Pearson correlations at the reported precision. Next RStudio checkpoint: save the results table and verify predictions from the fitted equations against R for three actual observations, one per year.
+
+## Three numeric regression predictions verified, 2026-11-30
+
+RStudio output for the first eligible observation in each annual fit. Values are displayed to four decimal places. Residual is actual minus predicted moderate-session minutes.
+
+| Year | Vigorous minutes | Intercept | Slope × vigorous | Predicted by equation | Predicted by R | Actual moderate minutes | Residual |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 2020 | 30 | 39.8577 | 8.4484 | 48.3061 | 48.3061 | 60 | +11.6939 |
+| 2022 | 60 | 35.8127 | 24.7502 | 60.5629 | 60.5629 | 30 | −30.5629 |
+| 2024 | 30 | 39.7313 | 11.0021 | 50.7335 | 50.7335 | 30 | −20.7335 |
+
+All equation predictions match R's predict() within the code's numerical tolerance. Displayed intermediate terms are rounded after calculation. Next RStudio checkpoint: generate and save the predicted-versus-actual and residual-versus-predicted figures using all rows in each annual fit.
