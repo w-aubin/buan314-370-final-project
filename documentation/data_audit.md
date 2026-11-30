@@ -926,3 +926,14 @@ Outcome: reported muscle-strengthening activity at least twice per week. Annual 
 Including code 96 added 158 respondents. The weighted difference B minus A was −0.1398007 percentage points. Women minus all adults under A was approximately −4.49 percentage points. The direct survey-weighted women-minus-men contrast was −9.2551 percentage points (95% CI −10.5587 to −7.9516). The two sex groups contributed 31,505 of the 31,510 valid A responses. Dashes mark statistics absent from the pasted subgroup output.
 
 Next RStudio checkpoint: validate the separate 2020 and 2022 survey designs before calculating comparable annual estimates. The student requested completing the R analyses before drafting or discussing the report. Definition A remains the working definition.
+
+## Annual design checks for 2020 and 2022, 2026-11-30
+
+RStudio diagnostics from the separate annual survey designs:
+
+| Year | Observations | Strata | Nested clusters | Single-PSU strata | Min PSUs per stratum | Max PSUs per stratum | Design df |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 2020 | 31,568 | 52 | 624 | 0 | 4 | 19 | 572 |
+| 2022 | 27,651 | 52 | 623 | 0 | 4 | 18 | 571 |
+
+Both sample totals match the source files. The design degrees of freedom equal nested clusters minus strata in each year. Next checkpoint: compute separate annual all-adult valid-response estimates using Definition A. Previously audited frequency counts imply 9,345 of 30,525 valid responses meeting the threshold in 2020 and 7,932 of 26,553 in 2022. Survey-weighted results for these years are pending RStudio output.
