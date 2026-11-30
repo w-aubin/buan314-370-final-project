@@ -1237,3 +1237,9 @@ All equation predictions match R's predict() within the code's numerical toleran
 ## Annual predicted-versus-actual duration figure reviewed, 2026-11-30
 
 The student's diagnostic table contained 4,715 rows in 2020, 4,192 in 2022 and 4,955 in 2024, matching the three fitted samples. The screenshot showed actual moderate minutes on the horizontal axis, predicted moderate minutes on the vertical axis, and a 45-degree equality line in each panel. Fitted values occupy a narrower range than observed durations. Many short sessions lie above the line and the longest reported sessions lie below it. The residual-versus-predicted figure awaits visual review.
+
+## Annual duration residual plots reviewed, 2026-11-30
+
+The student supplied the residual-versus-predicted screenshot for the three annual women's duration regressions. The densest clusters are at lower fitted values near the zero-error line. In each panel, some positive residuals extend several hundred minutes above zero. Some of the higher fitted values have large negative residuals. Positive residuals indicate underprediction of actual moderate-session minutes. Both numeric-model diagnostic figures have now been visually reviewed.
+
+Next RStudio checkpoint: fit a separate unweighted linear probability model in each annual female common sample. Use twice-weekly strengthening under Definition A as the binary outcome and weekly moderate and vigorous activity as two additive predictors. Both predictors are expected to have positive associations given the observed group percentages. Check annual sample sizes, fitted coefficients, and mean predictions against observed proportions before assessing classification.
