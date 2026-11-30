@@ -1295,3 +1295,9 @@ The student's verification block completed and printed the expected counts. The 
 The student's local inventory showed one R script, `scripts/01_harmonize_nhis.R`, the processed three-year NHIS RDS present, and 12 saved analysis outputs (9 RDS files and 3 PNG figures). Script 01 produces the processed data. The inventory identified a gap in saved analysis scripts for downstream results.
 
 Added `scripts/02_nhis_age_tables.R` to reconstruct the three age tables from the processed file using the approved annual survey design, Definition A and confirmed age bands. When the age RDS already exists, script 02 compares the rebuilt tables with it and reports any difference. A clean R process on the student's local data has yet to verify this script. Screens, activity groups, duration and classification models, scenarios and figures still require reproduction coverage.
+
+## Script 02 age tables independently reproduced, 2026-11-30
+
+The student ran script 02 in a separate Windows R process. All three rebuilt tables (women, men, women minus men) matched the saved RDS at tolerance zero, with 15 rows each and exit status 0. R printed a notice that survey was built under R 4.6.2. The comparison completed successfully in the project environment.
+
+Added script 03 to rebuild the joint sample, unweighted all-adult activity groups and survey-weighted women's activity groups from the processed RDS. The expected counts are 3, 12 and 12. A local comparison against the saved activity-group file is pending.
