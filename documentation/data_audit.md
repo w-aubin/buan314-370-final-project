@@ -1209,3 +1209,15 @@ All six counts reconcile with the annual duration screen. Absolute correlations 
 ## Women's age and duration table saved in RStudio, 2026-11-30
 
 The student confirmed a successful six-row read-back of `output/tables/nhis_women_age_duration_2020_2022_2024.rds`, covering moderate and vigorous session durations in each of the three survey years. The choice of outcome for the first exploratory duration regression is pending.
+
+## Women's exploratory numeric regressions by year, 2026-11-30
+
+Student-reported unweighted ordinary least squares fits of moderate minutes per session on vigorous minutes per session, using all women with both durations in 1–720 minutes in each year. RMSE is computed on the same observations used for fitting.
+
+| Year | Paired N | Intercept | Vigorous-duration slope | R-squared | In-sample RMSE (minutes) |
+|---|---:|---:|---:|---:|---:|
+| 2020 | 4,715 | 39.8577 | 0.2816 | 0.0842 | 39.0159 |
+| 2022 | 4,192 | 35.8127 | 0.4125 | 0.1224 | 47.8496 |
+| 2024 | 4,955 | 39.7313 | 0.3667 | 0.0897 | 51.7849 |
+
+Annual sample counts and R-squared values agree with the earlier paired counts and squared Pearson correlations at the reported precision. Next RStudio checkpoint: save the results table and verify predictions from the fitted equations against R for three actual observations, one per year.
