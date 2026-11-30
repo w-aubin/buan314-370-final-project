@@ -1137,3 +1137,24 @@ Student-supplied annual unweighted sample results for adults with valid response
 | 2024 | Both | 8,668 | 5,576 | 64.33 |
 
 All 12 percentages match the displayed counts to two decimal places. Respondents and strength-threshold counts sum to 30,102 and 9,216 in 2020, 26,257 and 7,842 in 2022, and 31,109 and 9,694 in 2024. Next: estimate the weighted percentage meeting the strength threshold among women within each of these four activity groups and years.
+
+## Women's strength-training estimates by weekly aerobic activity group, 2026-11-30
+
+Student-supplied RStudio estimates from the annual Definition A survey designs, restricted to women with valid strength, moderate activity and vigorous activity responses. The outcome is strengthening at least twice weekly. Group membership uses the at-least-weekly threshold for each aerobic activity.
+
+| Year | Weekly activity | Valid responses | Met threshold | Unweighted % | Weighted % | SE (pp) | 95% CI lower (%) | 95% CI upper (%) |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 2020 | Neither | 5013 | 262 | 5.2264 | 4.7073 | 0.5018 | 3.7216 | 5.6930 |
+| 2020 | Moderate only | 7121 | 1626 | 22.8339 | 21.9798 | 0.6883 | 20.6278 | 23.3318 |
+| 2020 | Vigorous only | 253 | 126 | 49.8024 | 50.5706 | 4.0811 | 42.5014 | 58.6397 |
+| 2020 | Both | 3873 | 2347 | 60.5990 | 62.0057 | 1.0075 | 60.0267 | 63.9847 |
+| 2022 | Neither | 4663 | 208 | 4.4606 | 4.0414 | 0.3381 | 3.3774 | 4.7055 |
+| 2022 | Moderate only | 6041 | 1425 | 23.5888 | 23.2411 | 0.6651 | 21.9346 | 24.5475 |
+| 2022 | Vigorous only | 211 | 79 | 37.4408 | 39.0700 | 4.1034 | 30.9456 | 47.1944 |
+| 2022 | Both | 3420 | 2059 | 60.2047 | 60.8283 | 0.9500 | 58.9621 | 62.6945 |
+| 2024 | Neither | 5358 | 228 | 4.2553 | 3.9668 | 0.3364 | 3.3063 | 4.6274 |
+| 2024 | Moderate only | 7279 | 1818 | 24.9760 | 24.4902 | 0.6531 | 23.2075 | 25.7729 |
+| 2024 | Vigorous only | 234 | 107 | 45.7265 | 50.5805 | 4.2868 | 42.0956 | 59.0653 |
+| 2024 | Both | 3983 | 2463 | 61.8378 | 62.0259 | 0.9617 | 60.1371 | 63.9147 |
+
+Each group's denominator and numerator fit within the corresponding all-adult counts. All 12 unweighted percentages reproduce to four decimal places, and each weighted estimate lies inside its reported interval. Across the four groups, the annual counts (valid, met threshold) are 2020 (16,260, 4,361), 2022 (14,335, 3,771), and 2024 (16,854, 4,616). Next local checkpoint: save the three joint-sample and activity-group tables and verify their read-back.
