@@ -1267,3 +1267,21 @@ Unweighted in-sample results at the 0.50 cutoff. Positive class: meeting the twi
 | 2024 | 10,718 | 2,153 | 1,520 | 2,463 | 0.0443 | 0.6208 | 0 (0%) | 78.2070 | 72.6118 | 5.5951 |
 
 The cell totals reproduce each year's fitted N and the earlier weekly-activity tables. Only the group weekly in both aerobic activities was classified as meeting the threshold. In 2024 the model identified 2,463 of the 4,616 actual positives (53.36%). Next: apply the two fitted models to three illustrative profiles for Part 8.4, check predictor ranges and save the predictions locally.
+
+## Part 8.4 model scenarios checked, 2026-11-30
+
+All three illustrative cases specify weekly moderate activity. A reports less-than-weekly vigorous activity with a 30-minute vigorous session, B weekly vigorous activity with a 30-minute session, and C weekly vigorous activity with a 60-minute session. The numeric prediction is moderate minutes per session and the probability is for meeting the twice-weekly strength threshold. Values are transcribed at the student's display precision.
+
+| Year | Case | Predicted moderate minutes | Strength probability | Outside observed predictor ranges |
+|---|---|---:|---:|---|
+| 2020 | A | 48.31 | 0.2262 | FALSE |
+| 2020 | B | 48.31 | 0.6099 | FALSE |
+| 2020 | C | 56.75 | 0.6099 | FALSE |
+| 2022 | A | 48.19 | 0.2370 | FALSE |
+| 2022 | B | 48.19 | 0.6001 | FALSE |
+| 2022 | C | 60.56 | 0.6001 | FALSE |
+| 2024 | A | 50.73 | 0.2485 | FALSE |
+| 2024 | B | 50.73 | 0.6208 | FALSE |
+| 2024 | C | 61.74 | 0.6208 | FALSE |
+
+A and B share the numeric prediction in each year; B and C share the strength probability. The 2024 B predictions agree with the fitted-equation checkpoint within coefficient rounding. All scenario predictor values passed the specified range checks. Next local checkpoint: verify the saved case and model tables against the current R objects and preserve the three actual-row numeric checks.
