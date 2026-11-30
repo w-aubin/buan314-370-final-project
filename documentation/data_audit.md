@@ -1205,3 +1205,7 @@ The student supplied unweighted Pearson correlations using each activity's own v
 | 2024 | Vigorous | 5,179 | 11 | +0.0284 |
 
 All six counts reconcile with the annual duration screen. Absolute correlations range from 0.0208 to 0.0527, below the course's approximate 0.20 screening benchmark. The separate moderate–vigorous duration pairing passed that benchmark each year. The direction of the candidate numeric regression remains a student decision.
+
+## Women's age and duration table saved in RStudio, 2026-11-30
+
+The student confirmed a successful six-row read-back of `output/tables/nhis_women_age_duration_2020_2022_2024.rds`, covering moderate and vigorous session durations in each of the three survey years. The choice of outcome for the first exploratory duration regression is pending.
