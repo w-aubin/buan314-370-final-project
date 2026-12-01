@@ -1,0 +1,24 @@
+NHIS clean-copy reproducibility check
+Verified on: 2026-11-30
+R version 4.6.1 (2026-06-24 ucrt)
+survey: 4.5
+ggplot2: 4.0.3
+
+Inputs: original 2020, 2022, and 2024 NHIS adult survey ZIP files.
+Master script: run_nhis.R. Scripts 01 through 06 exited successfully.
+Combined data: 91,848 rows, 12 columns, 0 duplicate year-household IDs.
+Comparison: identical R objects for RDS files; matching MD5 hashes for PNGs.
+
+MATCH  nhis_2020_2022_2024_combined.rds
+MATCH  nhis_duration_pairs_by_year.png
+MATCH  nhis_women_duration_predicted_vs_actual.png
+MATCH  nhis_women_duration_residuals.png
+MATCH  nhis_activity_groups_2020_2022_2024.rds
+MATCH  nhis_age_results_2020_2022_2024.rds
+MATCH  nhis_predictor_screens.rds
+MATCH  nhis_women_age_duration_2020_2022_2024.rds
+MATCH  nhis_women_case_predictions.rds
+MATCH  nhis_women_duration_2020_2022_2024.rds
+MATCH  nhis_women_duration_models.rds
+MATCH  nhis_women_duration_prediction_checks.rds
+MATCH  nhis_women_strength_classification.rds
