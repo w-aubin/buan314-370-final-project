@@ -1307,3 +1307,9 @@ Added script 03 to rebuild the joint sample, unweighted all-adult activity group
 The student's separate R process reported that all three rebuilt activity tables matched the existing results. The joint sample had 3 rows, the all-adult groups 12, and the women's groups 12. Exit status was 0. The survey package build warning did not interrupt the comparison.
 
 Script 04 recreates the three screening RDS files using the verified function definitions in the student's console transcript. Validation against the local saved files is pending.
+
+## Script 04 screening tables reproduced, 2026-11-30
+
+The separate R process printed MATCH for nhis_predictor_screens, nhis_women_duration_2020_2022_2024 and nhis_women_age_duration_2020_2022_2024, and exited with status 0. With scripts 02 and 03, five of the nine inventoried RDS outputs have now matched the saved files. The warning about the survey package build version was present during the successful run.
+
+Added script 05 to reconstruct the remaining four model-related RDS files from the processed data, using the annual eligibility rules, model formulas, checks and case profiles from the console analysis. Matching against the student's local files is pending.
