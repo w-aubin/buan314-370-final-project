@@ -1301,3 +1301,9 @@ Added `scripts/02_nhis_age_tables.R` to reconstruct the three age tables from th
 The student ran script 02 in a separate Windows R process. All three rebuilt tables (women, men, women minus men) matched the saved RDS at tolerance zero, with 15 rows each and exit status 0. R printed a notice that survey was built under R 4.6.2. The comparison completed successfully in the project environment.
 
 Added script 03 to rebuild the joint sample, unweighted all-adult activity groups and survey-weighted women's activity groups from the processed RDS. The expected counts are 3, 12 and 12. A local comparison against the saved activity-group file is pending.
+
+## Script 03 activity tables reproduced, 2026-11-30
+
+The student's separate R process reported that all three rebuilt activity tables matched the existing results. The joint sample had 3 rows, the all-adult groups 12, and the women's groups 12. Exit status was 0. The survey package build warning did not interrupt the comparison.
+
+Script 04 recreates the three screening RDS files using the verified function definitions in the student's console transcript. Validation against the local saved files is pending.
