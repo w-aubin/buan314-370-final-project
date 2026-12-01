@@ -1313,3 +1313,7 @@ Script 04 recreates the three screening RDS files using the verified function de
 The separate R process printed MATCH for nhis_predictor_screens, nhis_women_duration_2020_2022_2024 and nhis_women_age_duration_2020_2022_2024, and exited with status 0. With scripts 02 and 03, five of the nine inventoried RDS outputs have now matched the saved files. The warning about the survey package build version was present during the successful run.
 
 Added script 05 to reconstruct the remaining four model-related RDS files from the processed data, using the annual eligibility rules, model formulas, checks and case profiles from the console analysis. Matching against the student's local files is pending.
+
+## Script 05 model results reproduced, 2026-11-30
+
+The student's Rscript run printed MATCH for nhis_women_duration_models, nhis_women_duration_prediction_checks, nhis_women_strength_classification and nhis_women_case_predictions and exited with status 0. All nine inventoried NHIS RDS outputs have now matched. The local script reported 341 lines and repeated the four matches. The pinned reference has 165 lines. Verification with a clean local copy and reproduction of the three figures remain pending.
