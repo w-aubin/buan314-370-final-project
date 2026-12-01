@@ -1317,3 +1317,5 @@ Added script 05 to reconstruct the remaining four model-related RDS files from t
 ## Script 05 model results reproduced, 2026-11-30
 
 The student's Rscript run printed MATCH for nhis_women_duration_models, nhis_women_duration_prediction_checks, nhis_women_strength_classification and nhis_women_case_predictions and exited with status 0. All nine inventoried NHIS RDS outputs have now matched. The local script reported 341 lines and repeated the four matches. The pinned reference has 165 lines. Verification with a clean local copy and reproduction of the three figures remain pending.
+
+The student backed up the 341-line copy and reran script 05. Each of the four model files matched once and the process exited with status 0. Script 06 now reproduces the three original plot specifications and compares regenerated PNG bytes with the saved figures. Its local rendering check is pending.
