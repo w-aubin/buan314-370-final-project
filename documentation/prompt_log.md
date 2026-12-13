@@ -235,3 +235,9 @@ ChatGPT inspected the current main branch and preserved the separate UK comparis
 ChatGPT removed the byline from the public report, metadata, bibliography and interactive page. The public HTML embeds the public PDF. The student submission remains separate. The update includes the public report and source under report/static, docs/index.html, scripts 07–10, run_nhis.R, README.md, .gitignore and supporting documentation. Raw and processed survey files remain outside the repository.
 
 Verification included a clean run with fresh CDC downloads, comparison with the supplied processed file in R, checks of the public PDF and its embedded copy, and offline checks at three browser widths. The postmortem remains for the student to write.
+
+## December 13, 2026 | Public report deployment
+
+The student clarified that GitHub was already open locally and confirmed each publishing step. The student selected Deploy from a branch, main, /docs and saved the settings. ChatGPT checked the GitHub Pages build, compared the published file with docs/index.html and checked the navigation and source links.
+
+The original UK report link redirected to an unrelated landing page. ChatGPT updated the reference to ukactive, linked the R transcription and linked the exercise preference article to its PubMed record. The data and model results were unchanged. The live URL was added to the README and both report title pages. The public PDF and the separate class preview were compiled locally. The public page passed offline testing at three widths and its download matched the public PDF.

@@ -1,6 +1,6 @@
 # Health Club Service and Customer Demand Analysis
 
-**[Read the public report (PDF)](report/static/report.pdf)** · [Download the interactive report](https://raw.githubusercontent.com/w-aubin/buan314-370-final-project/main/docs/index.html)
+**[Open the live interactive report](https://w-aubin.github.io/buan314-370-final-project/)** · [Read the public report (PDF)](report/static/report.pdf) · [Download the interactive report](https://raw.githubusercontent.com/w-aubin/buan314-370-final-project/main/docs/index.html)
 
 Should the club pilot small-group strength training for women? This BUAN 314–370 project uses the National Health Interview Survey to compare exercise patterns across age groups. The proposed pilot would measure local demand, repeat attendance, costs and renewals.
 
