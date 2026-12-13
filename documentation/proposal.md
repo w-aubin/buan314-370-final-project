@@ -1,24 +1,45 @@
-# Project proposal
+# Data viability for a women’s strength-training pilot
 
-**Working title:** Health Club Service and Customer Demand Analysis  
-**Status:** Preliminary; awaiting health-club operator's five-question interview.
+**BUAN 314–370 · December 13, 2026 · Approved by the student**
 
-## Current context
-A full-service health-club operator may wish to prioritize fitness and wellness services for different customer groups. The student selected the fitness/wellness-services direction as a tentative priority. No final decision, geographic scope, dataset, prediction targets, or numerical findings have been approved.
+The National Health Interview Survey (NHIS) supports the descriptive and predictive questions in the final report. The screening below documents the evidence available at report completion. It does not reconstruct decisions made before the analysis.
 
 ## Three problem statements
-| Type | Student-approved problem statement | Outcome / units | Scope / one row | Status |
-|---|---|---|---|---|
-| Descriptive | Pending | Pending | Pending | Not drafted |
-| Predictive: numeric and binary targets | Pending | Pending | Pending | Not drafted |
-| Prescriptive | Pending | Pending | Pending | Not drafted |
 
-## Dataset candidate scorecard
-| Source | Access | License | Relevance | Granularity | Size | Variable mix | Correlation | Documentation | Provenance | Privacy | Room to grow | Verdict |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Not yet selected | | | | | | | | | | | | |
+- **Descriptive.** How did the share of U.S. adult women reporting strength training at least twice a week vary by age group and weekly aerobic activity in 2020, 2022 and 2024?
+- **Predictive.** Among women reporting both session lengths, how well do vigorous workout length and weekly frequency predict moderate minutes per session? Among women reporting all three activity frequencies, how well do weekly moderate and vigorous activity indicators predict whether a woman strength trains at least twice a week?
+- **Prescriptive.** Which introductory strength class should the club offer to retain members within its limits on instructor hours and room capacity?
 
-**Note:** Do not claim that a dataset meets the assignment requirements before inspecting a downloaded source, documentation, and target correlations.
+## Viability scorecard
+
+**10 passes, 1 concern, 0 failures.** The concern limits what the operator can conclude about retention.
+
+| Criterion | Rating | Evidence |
+|---|---|---|
+| Access | Pass | The replication run downloaded all three Sample Adult ZIP files directly from CDC and reproduced the combined dataset. The [source register](https://github.com/w-aubin/buan314-370-final-project/blob/main/documentation/data_provenance.md) records the URLs, file sizes and checksums. |
+| License | Pass | The NCHS public-use agreement permits statistical reporting and analysis. The repository provides instructions for downloading the source files. It excludes the underlying respondent records. |
+| Relevance | Pass | Strength frequency provides the descriptive measure and binary outcome. Moderate minutes provide the numeric outcome. The files also record age, vigorous minutes and both aerobic frequencies. |
+| Granularity | Pass | One row describes one sampled adult in a survey year. The combination of survey year and household ID had zero missing values and zero duplicates. Each year represents a separate cross-section. |
+| Size | Pass | The combined file contains 91,848 records and 12 fields. The annual counts are 31,568, 27,651 and 32,629. The 2024 duration model used 4,929 women and the classification model used 16,854. |
+| Variable mix | Pass | Numeric measures include age, moderate minutes, vigorous minutes and weekly vigorous frequency. Categorical measures include age band, weekly aerobic activity group and whether strength training reached twice weekly. |
+| Correlation | Pass | Among women in 2024, moderate and vigorous session lengths had r = 0.299 across 4,955 pairs. The strength outcome and weekly vigorous activity had r = 0.434 across 16,955 pairs. Both exceed the course benchmark of about 0.20 in absolute value. Each comparison uses an independent survey measure rather than a recoding of the target. |
+| Documentation | Pass | CDC provides annual Sample Adult codebooks. Appendix A documents the frequency codes, duration limits, age groups and survey design fields used in the report. |
+| Provenance | Pass | The National Center for Health Statistics (NCHS) runs NHIS. U.S. Census Bureau field staff conduct interviews. The analysis uses CDC’s annual Sample Adult releases. |
+| Privacy and ethics | Pass | The selected fields contain no names or contact details. The public-use household code supports duplicate checks. Results are reported in aggregate, with no attempts to identify respondents or match them to club members. |
+| Room to grow | Concern | NHIS measures reported exercise habits. It cannot establish demand for this club’s class or the effect on renewals. To resolve this, test a defined class time, price and format locally. Record invitations, bookings, attendance, instructor costs, capacity and renewal outcomes. If demand exceeds capacity, the proposed lottery allows comparison by original seat offer. |
+
+## Source checks
+
+- **Permitted use.** The [NCHS Data User Agreement](https://www.cdc.gov/nchs/policy/data-user-agreement.html) states, “Use the data in this dataset for statistical reporting and analysis only.”
+- **Collection.** The [NHIS overview](https://www.cdc.gov/nchs/nhis/about/) states, “The U.S. Census Bureau employs and trains field staff to conduct these interviews.”
+- **Annual documentation.** [2020](https://www.cdc.gov/nchs/nhis/documentation/2020-nhis.html) · [2022](https://www.cdc.gov/nchs/nhis/documentation/2022-nhis.html) · [2024](https://www.cdc.gov/nchs/nhis/documentation/2024-nhis.html)
+- **Reproducibility.** The [project scripts](https://github.com/w-aubin/buan314-370-final-project/tree/main/scripts) reproduce the combined data in script 01, classification results in 05, correlations and pair counts in 07_report_figures, and the revised duration estimates in 09. See Tables 1, 6, 7, 8 and A2 in the report.
+
+The separate UK attendance table describes visits to leisure facilities. Its seven age percentages supply context only and do not enter the U.S. models.
+
+## Project history
+
+The dated entries below preserve the original feasibility checks and the decisions that led to the final NHIS analysis. The approved scorecard above reflects the completed work.
 
 ## Preliminary feasibility comparison — 2026-11-18
 

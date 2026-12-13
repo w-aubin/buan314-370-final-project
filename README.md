@@ -6,6 +6,14 @@ Should the club pilot small-group strength training for women? This BUAN 314–3
 
 The [interactive report](docs/index.html) works offline. On GitHub, choose **Download raw file** and open the saved HTML in a browser. It includes seven charts, the survey year and age explorer, and a downloadable public PDF. The published materials omit the student's name. The course submission is kept separate.
 
+## Business questions
+
+- **Descriptive.** How did the share of U.S. adult women reporting strength training at least twice a week vary by age group and weekly aerobic activity in 2020, 2022 and 2024?
+- **Predictive.** Among women reporting both session lengths, how well do vigorous workout length and weekly frequency predict moderate minutes per session? Among women reporting all three activity frequencies, how well do weekly moderate and vigorous activity indicators predict whether a woman strength trains at least twice a week?
+- **Prescriptive.** Which introductory strength class should the club offer to retain members within its limits on instructor hours and room capacity?
+
+See the [NHIS viability scorecard](documentation/proposal.md#viability-scorecard) for evidence on all eleven criteria. The club would need local attendance and renewal records to evaluate the pilot.
+
 ## Reproduce the analysis
 
 1. Download or clone the repository into a new folder. Script 01 stops if its processed file already exists. Keep any earlier project copy intact.
@@ -34,7 +42,7 @@ Compile main.tex in Overleaf with pdfLaTeX and BibTeX or run pdfLaTeX, BibTeX an
 
 ## Documentation
 
-- [Original project proposal](documentation/proposal.md) and [data audit](documentation/data_audit.md)
+- [Project proposal and viability scorecard](documentation/proposal.md#viability-scorecard) and [data audit](documentation/data_audit.md)
 - [Codebook](documentation/codebook.md), [wrangling log](documentation/wrangling_log.md) and [model expectations](documentation/expectations.md)
 - [Interactive plan](documentation/interactive_plan.md), [data notes](documentation/interactive_data_notes.md) and [reader checks](documentation/interactive_checks.md)
 - [Prompt log](documentation/prompt_log.md) and [student-authored postmortem](documentation/postmortem.md) (pending)

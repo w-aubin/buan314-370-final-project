@@ -241,3 +241,13 @@ Verification included a clean run with fresh CDC downloads, comparison with the 
 The student clarified that GitHub was already open locally and confirmed each publishing step. The student selected Deploy from a branch, main, /docs and saved the settings. ChatGPT checked the GitHub Pages build, compared the published file with docs/index.html and checked the navigation and source links.
 
 The original UK report link redirected to an unrelated landing page. ChatGPT updated the reference to ukactive, linked the R transcription and linked the exercise preference article to its PubMed record. The data and model results were unchanged. The live URL was added to the README and both report title pages. The public PDF and the separate class preview were compiled locally. The public page passed offline testing at three widths and its download matched the public PDF.
+
+## December 13, 2026 | Overleaf review and data viability
+
+**Context.** The student enabled GitHub Pages, reviewed the live report and uploaded the named Overleaf PDFs for a private check. The repository still had preliminary problem statements and an empty candidate scorecard.
+
+**Request.** After reviewing the eleven-criterion scorecard, the student replied “I agree” to the proposal to add it to the repository.
+
+**Constraints.** Keep the named class submission separate, retain dated feasibility notes, and preserve the distinction between national exercise patterns and the local evidence needed to evaluate retention.
+
+**Verification.** The two final Overleaf corrections concerned the Table 7 reference and the prompt-log wording. The 169 checked numerical entries matched the R outputs. ChatGPT checked the sample sizes and correlations, documented ten passes and one concern in documentation/proposal.md, and linked the scorecard and three business questions from the README. The student approved the assessment after the analysis. No changes were made to the survey data, code, models or public reports.
