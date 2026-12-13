@@ -145,3 +145,93 @@
 | 2026-11-30 | Student supplied three MATCH lines for script 04 and exit status 0. | Recorded the verified screening outputs and prepared a standalone model-table rebuild. | scripts/05_nhis_models.R, documentation/data_audit.md, documentation/prompt_log.md | Next: run script 05 in a separate R process and verify four model output files. |
 | 2026-11-30 | Student shared the script 05 run with four repeated matches, a local line count of 341 and exit status 0. | Confirmed all four model results and checked the reference script length of 165 lines. | documentation/data_audit.md, documentation/prompt_log.md | Verify a clean local copy of script 05 before moving to figures. |
 | 2026-11-30 | Student confirmed the backup and reran script 05 to check the duplicate output. | Verified one set of four matches and exit status 0. Prepared script 06 from the plotting commands in the original analysis. | scripts/06_nhis_figures.R, documentation/data_audit.md, documentation/prompt_log.md | Run script 06 locally and check the three PNG comparisons. |
+
+## December 13, 2026 | Report figures
+
+> Ahh okay lets get it done then
+
+ChatGPT used the uploaded combined NHIS file to expand the static report to seven figures. It used Python for draft graphics, survey checks and correlation tables. The earlier draft included the figure PDFs and LaTeX report sections.
+
+> I really like the visuals. Now were you allowed to help me create those or should I have done them in R. I just want to make sure we are following the rules.
+
+ChatGPT reviewed the assignment. It permits AI coding help and specifies one analysis language throughout the project. The Python draft departed from the project's R workflow. No data or files changed during the review.
+
+> okay lets do it
+
+ChatGPT reran scripts 02–05 on the supplied combined file, created and tested script 07, replaced the seven graphics and both correlation tables with R outputs, updated the disclosure and compiled the report locally. The RStudio check is recorded below.
+
+Files added or revised include `scripts/07_report_figures.R`, `run_nhis_with_report.R`, `output/figures/report_R/`, `output/tables/report_R/`, `documentation/report_R/`, `README_report_R.md`, the seven Overleaf figure PDFs and the exploration, codebook, wrangling and AI-use sections. No changes were pushed to GitHub.
+
+## December 13, 2026 | RStudio verification and PDF review
+
+> done
+
+ChatGPT supplied the working directory and script path checks. No file changes.
+
+> came back true
+
+ChatGPT supplied the command to run script 07 in RStudio. The local run wrote seven PDF and PNG pairs to output/figures/report_R and supporting tables and session information to output/tables/report_R.
+
+The next two messages contained RStudio console output. ChatGPT checked the reported estimates, sample sizes and model results. The first excerpt ended after four figures. The follow-up confirmed all seven pairs and both PASS messages. Of 4,616 women who met the threshold, the model missed 2,153 (46.6%). No files changed during the console review.
+
+> why dont I just upload the pdf to you?
+
+ChatGPT agreed to review the exported PDFs directly. The next message included all seven PDFs. ChatGPT checked the charts against the R outputs, incorporated the seven original files, updated the verification and AI-use statements and compiled the report locally.
+
+Revised Overleaf files include figures/age-2024.pdf, figures/age-trend.pdf, figures/aerobic-sessions.pdf, figures/correlations.pdf, figures/duration-predictions.pdf, figures/duration-residuals.pdf, figures/classification.pdf, sections/codebook.tex and sections/wrangling.tex (including distinct appendix table links), sections/ai-use.tex and this log supplement. The model specifications and report conclusions were unchanged.
+
+## December 13, 2026 | BUAN 314, Part 8.1
+
+> Alright lets do it
+
+ChatGPT checked the course's instructions, the existing one-predictor model and the 2024 correlation matrix. It used base R to compare five possible additions using the women who reported both session lengths in each survey year. It requested the student's choice of predictor and expected directions before fitting a revised model.
+
+Files created include scripts/08_duration_screen.R, output/tables/duration_screen/candidates.csv, output/tables/duration_screen/samples.csv and the three notes in documentation/duration_screen. The project data, previous models, graphics and report did not change.
+
+## December 13, 2026 | BUAN 314, Part 8
+
+> yes, and I would predict that women with more vigorous excercise patterns would have longer moderate excercies sessions since their endurance and conditioning can allow the to sustain longer sessions at an easier intensity
+
+The student chose vigorous sessions per week as the second predictor. ChatGPT edited the student's expectation for clarity, separated the two predictors, and checked the annual counts of valid responses. The hypothesis concerns conditioning, which the selected fields do not measure directly.
+
+ChatGPT asked how vigorous session length would relate to moderate session length when weekly frequency was the same. The student selected the following response.
+
+> Longer moderate sessions, for the same endurance and conditioning reason
+
+ChatGPT recorded both expected directions before fitting the revised regressions. See expectations.md for the edited wording.
+
+ChatGPT fitted annual ordinary least squares models for 2020, 2022 and 2024, verified every fitted value, checked the example cases, regenerated Figures 5 and 6 in R and updated the report draft. The current draft assumes two weekly vigorous sessions for B and C so session length can vary while frequency stays fixed. The original strength model is unchanged.
+
+Files added or revised include scripts/09_duration_model.R, run_nhis_updated.R, output/tables/duration_update, output/figures/duration_update, documentation/duration_update, and the report's summary, business question, data, preparation, model results, limitations, codebook, verification log, AI disclosure, prompt supplement and two duration figures. The earlier scripts and results remain available.
+
+## December 13, 2026 | Script 09 verification in RStudio
+
+> done
+
+ChatGPT provided the command to run scripts/09_duration_model.R in RStudio. The student shared the console results for all three years. The script checked 13,795 fitted values and wrote the two updated figures in PDF and PNG format. ChatGPT compared the model estimates and example calculations with the student's output.
+
+The student uploaded duration-predictions(1).pdf and duration-residuals(1).pdf. ChatGPT checked their titles, reference lines, labels, sample sizes and placement on pages 9 and 10. The Overleaf source uses these unchanged PDFs under figures/duration-predictions.pdf and figures/duration-residuals.pdf. The other five RStudio figures were retained. Files updated include those two PDFs, sections/wrangling.tex, sections/ai-use.tex and this prompt log supplement.
+
+## December 13, 2026 | Report voice and interactive report
+
+> Yes, and one correction I would like to make to the report, we use the word "I" a lot and for a research/analysis paper, I feel that is unprofessional. Could we quickyl restructure it to read more professional, unless that is what my professor wants
+
+The student approved the proposed age and survey year explorer. ChatGPT checked the project instructions and prepared a separate editorial draft for author review. It preserved the operator's quotation, student decisions, model results and seven RStudio figure PDFs. It edited the prose in the executive summary, business problem, exploration, models, recommendations, next steps and appendices. The previous version remains separate.
+
+ChatGPT hand-coded docs/index.html with inline CSS and JavaScript, wrote scripts/10_interactive_data.R, updated the optional run_nhis_interactive.R runner, exported output/interactive/data.json and prepared documentation and a locally compiled PDF under report/static. The page includes the age explorer, seven chart counterparts and an embedded copy of the PDF. No publication or GitHub push took place.
+
+## December 13, 2026 | GitHub preparation
+
+> Oh I like that a lot!
+
+ChatGPT reviewed the deliverables and identified the remaining repository, publication and student reflection steps. No files changed.
+
+> Yes continue
+
+ChatGPT inspected the current main branch and preserved the separate UK comparison. The repository was already public. ChatGPT asked which report version should be published.
+
+> Use a public version without my name and keep the named PDF for class
+
+ChatGPT removed the byline from the public report, metadata, bibliography and interactive page. The public HTML embeds the public PDF. The student submission remains separate. The update includes the public report and source under report/static, docs/index.html, scripts 07–10, run_nhis.R, README.md, .gitignore and supporting documentation. Raw and processed survey files remain outside the repository.
+
+Verification included a clean run with fresh CDC downloads, comparison with the supplied processed file in R, checks of the public PDF and its embedded copy, and offline checks at three browser widths. The postmortem remains for the student to write.

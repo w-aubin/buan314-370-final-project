@@ -1,0 +1,107 @@
+\newpagepart
+
+\major{5. Predicting moderate minutes per session}
+
+The analysis tested two expectations. At a fixed vigorous session length, women who exercised vigorously more often were expected to report longer moderate workouts. At the same weekly frequency, women with longer vigorous workouts were also expected to report longer moderate sessions. Endurance and conditioning could help explain both patterns, but the survey measures neither directly.
+
+For 2024, let \(V\) be vigorous minutes per session and \(F\) be vigorous sessions per week.
+\[
+\widehat{\text{Moderate minutes per session}} = 34.611 + 0.367 V + 2.003 F.
+\]
+Holding weekly frequency fixed, each additional vigorous minute corresponded to 0.367 more predicted moderate minutes. Holding vigorous session length fixed, one additional vigorous session per week corresponded to 2.0 more predicted moderate minutes.
+
+\begin{minipage}{\linewidth}
+\captionof{table}{Annual duration models for women with both session lengths and vigorous frequency}\label{tab:7}
+\small\renewcommand{\arraystretch}{1.06}\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrr@{}}\toprule
+\textbf{Model measure} & \textbf{2020} & \textbf{2022} & \textbf{2024} \\ \midrule
+Number of respondents & 4,690 & 4,176 & 4,929 \\
+Intercept (minutes) & 38.19 & 34.28 & 34.61 \\
+Minutes per additional vigorous minute & 0.270 & 0.381 & 0.367 \\
+Minutes per additional weekly vigorous session & 0.797 & 1.217 & 2.003 \\
+R\textsuperscript{2} & 0.081 & 0.105 & 0.102 \\
+In-sample RMSE (minutes) & 38.3 & 47.3 & 50.9 \\
+\bottomrule\end{tabularx}
+\end{minipage}
+
+In 2024 the two measures explained 10.2\% of the variation in moderate workout length. The root mean squared error was 50.9 minutes, a substantial error for planning a class.
+
+\begin{minipage}{\linewidth}\centering
+\includegraphics[width=\linewidth,height=.36\textheight,keepaspectratio]{figures/duration-predictions.pdf}
+\captionof{figure}{A 2024 respondent reported one 30-minute vigorous workout per week. The model predicted 47.6 moderate minutes. She reported 30, so her point falls above the line.}\label{fig:2}
+\end{minipage}
+
+\newpagepart
+
+\major{How large were the errors, and in which direction?}
+
+Figure~\ref{fig:3} expresses each difference in minutes. For the 2024 respondent in Figure~\ref{fig:2}, actual minus predicted was \ensuremath{-}17.6 minutes. A 2020 respondent reported 60 minutes against a prediction of 47.9, giving a positive residual of 12.1 minutes. The 2020 point sits above zero because the model underpredicted her session.
+
+\begin{minipage}{\linewidth}\centering
+\includegraphics[width=\linewidth,height=.38\textheight,keepaspectratio]{figures/duration-residuals.pdf}
+\captionof{figure}{Points above zero represent sessions that lasted longer than predicted. The 2020 example has a positive residual of 12.1 minutes.}\label{fig:3}
+\end{minipage}
+
+These errors concern moderate aerobic exercise. The club can ask members directly how long they would like a weights class to last.
+
+\minorhead{Can aerobic habits identify whom to invite?}
+
+The second model estimated the probability that a woman already strength trained at least twice a week. For 2024, it started at 4.4\% for women reporting neither weekly activity. Weekly moderate activity added 20.4 percentage points to the fitted probability, holding vigorous activity constant. Weekly vigorous activity added 37.2 percentage points, holding moderate activity constant. The equation below shows the fitted coefficients rounded to four decimal places.
+
+\[\widehat P(\text{strength training twice weekly or more}) = 0.0443 + 0.2041 M + 0.3723 V.\]
+
+Here \(M\) denotes weekly moderate activity and \(V\) denotes weekly vigorous activity. Each indicator takes a value of 1 for yes and 0 for no.
+
+\newpagepart
+
+\major{Who does the classification miss?}
+
+Using a 50\% probability cutoff, the model correctly classified 78.2\% of the 16,854 women in its 2024 sample. Predicting that everyone fell below the threshold would have been correct 72.6\% of the time. Table~\ref{tab:8} shows who an invitation based on the model would miss. Of the 4,616 women who reported strength training at least twice a week, 2,153 (46.6\%) were classified below the threshold. In 2024, all 16,854 fitted probabilities fell between zero and one. The share outside that range was 0\%, and the model explained 23.0\% of the variation in the binary outcome ($R^2=0.230$).
+
+\begin{minipage}{\linewidth}
+\captionof{table}{Model classifications compared with reported behavior, 2024}\label{tab:8}
+\small\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrr@{}}\toprule
+\textbf{Model classification} & \textbf{Actually below} & \textbf{Actually met} \\ \midrule
+Predicted below & 10,718 & 2,153 \\
+Predicted met & 1,520 & 2,463 \\
+\bottomrule\end{tabularx}
+\end{minipage}
+\note{Source: NHIS women's strength-classification output. ``Met'' means strength training at least twice a week. Counts and accuracy are in-sample.}
+
+Figure~\ref{fig:by-outcome} shows where those errors occurred. Of the 4,616 women who met the strength threshold, 1,818 reported weekly moderate activity alone. Their predicted probability was 24.8\%, below the 50\% cutoff.
+
+\begin{minipage}{\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/classification.pdf}
+\captionof{figure}{Each color shows how one outcome group is distributed across the four predicted probabilities. With a 50\% cutoff, only women reporting both weekly activities were classified as meeting the threshold.}\label{fig:by-outcome}
+\end{minipage}
+
+\newpagepart
+
+\major{What changes between member profiles?}
+
+All three women in Table~\ref{tab:9} report moderate activity at least weekly. Cases A and B have the same vigorous workout length but different frequencies. Cases B and C both report two vigorous workouts per week. The difference between them is how long each one lasts.
+
+\begin{minipage}{\linewidth}
+\captionof{table}{Predicted outcomes for three member profiles, 2024}\label{tab:9}
+\small\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrrr@{}}\toprule
+\textbf{Profile} & \textbf{\shortstack[r]{Vigorous\\minutes}} & \textbf{\shortstack[r]{Vigorous\\sessions/week}} & \textbf{\shortstack[r]{Predicted\\moderate minutes}} & \textbf{\shortstack[r]{Strength\\probability}} \\ \midrule
+A. Moderate weekly only & 30 & $<1$ & 45.6 & 24.8\% \\
+B. Both weekly & 30 & 2 & 49.6 & 62.1\% \\
+C. Both weekly & 60 & 2 & 60.6 & 62.1\% \\
+\bottomrule\end{tabularx}
+\end{minipage}
+\note{Source: NHIS 2024 women's models. Durations are minutes per session. The survey codes less than weekly as 0. All three combinations of vigorous minutes and frequency occurred in the duration sample. Strength probability refers to training at least twice a week.}
+
+\minorhead{Checking the prediction for case B}
+
+For two 30-minute vigorous sessions per week, the duration equation gives
+\[
+34.611 + 0.367(30) + 2.003(2) \approx 49.6 \text{ moderate minutes per session}.
+\]
+Both weekly indicators equal 1, so the strength equation gives
+\[
+0.0443 + 0.2041(1) + 0.3723(1) = 0.6207 \approx 62.1\%.
+\]
+
+The predicted moderate workout is 11.0 minutes longer in case C than in case B. The strength probability stays at 62.1\% because the classification model uses weekly participation. The two women have the same weekly indicators.
+
+The national estimates give the club a starting point. Members can answer the remaining question directly. Would they attend an introductory class, especially if they have never lifted weights?

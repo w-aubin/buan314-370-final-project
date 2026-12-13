@@ -19,3 +19,21 @@ scratch/
 *.pfx
 # Avoid large accidentally committed source files; check sizes before each commit.
 # Gitignore cannot enforce a general 50 MB size limit.
+
+# Local inputs and outputs are generated or downloaded from their sources.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+output/figures/*
+!output/figures/.gitkeep
+output/tables/*
+!output/tables/.gitkeep
+output/interactive/
+*.Rhistory
+*.RData
+*.aux
+*.log
+*.bbl
+*.blg
+*.synctex.gz

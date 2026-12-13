@@ -1,0 +1,55 @@
+\newpagepart
+
+\major{Appendix A. Analytical codebook}
+
+Table~\ref{tab:A1} documents how the public-use fields were interpreted in this analysis. The combined data file preserved their original values. Derived measures were constructed in the individual analysis scripts.
+
+\setcounter{table}{0}\renewcommand{\thetable}{A\arabic{table}}
+\renewcommand{\theHtable}{appendixA.\arabic{table}}
+
+\begin{minipage}{\linewidth}
+\captionof{table}{Fields and coding rules}\label{tab:A1}
+\small\begin{tabularx}{\linewidth}{@{}p{.26\linewidth}>{\raggedright\arraybackslash}X@{}}\toprule
+\textbf{Field or measure} & \textbf{Coding and use} \\ \midrule
+Survey year and household ID & SRVY\_YR identifies the annual file. HHX was read as text to preserve its identifier format. The combination identifies a row in the appended file. \\
+Sex and age & The women's analyses used SEX\_A = 2. Valid AGEP\_A values ranged from 18 through 85, with 85 including ages 85 and older. Bands were 18--24, 25--34, 35--44, 45--54, and 55+. \\
+Strength frequency & STRFREQW\_A values 2--28 met the twice-weekly threshold. Values 0 (less than weekly), 1 (once weekly), and 94 (never) fell below it. Other responses were excluded from this outcome. \\
+Weekly aerobic activity & For MODFREQW\_A and VIGFREQW\_A, values 1--28 indicated weekly activity. Values 0 and 94 fell below weekly frequency. Each respondent with valid responses for both measures was assigned to one of four groups. \\
+Session duration & MODMIN\_A and VIGMIN\_A are minutes per session. The paired analysis required a value from 1 to 720 for each. The duration model also used VIGFREQW\_A as a count from 0 to 28. Zero represented less than weekly. No woman with both valid times reported never exercising vigorously. Other special responses were excluded. \\
+Survey design & Annual descriptions used WTFA\_A as the adult weight, PSTRAT for strata, and PPSU for sampling units. The regression models used unweighted individual observations. \\
+Model diagnostics & A duration residual equals actual moderate minutes minus predicted moderate minutes. The binary model estimates the probability of meeting the twice-weekly strength threshold. \\
+\bottomrule\end{tabularx}
+\end{minipage}
+\note{Sources: NHIS adult codebooks for the corresponding survey years and project scripts 01--05 and 07--09.}
+
+\newpagepart
+\major{Appendix A. Correlation sample sizes}
+
+For Table~\ref{tab:6}, the starting group was the 17,639 women interviewed in 2024. Each pair uses all the women with valid values for both measures. The diagonal in Table~\ref{tab:A2} shows the number with a valid response for each individual measure.
+
+\begin{minipage}{\linewidth}
+\captionof{table}{Women with valid responses for each pair of measures, 2024}\label{tab:A2}
+\footnotesize\setlength{\tabcolsep}{2.2pt}\renewcommand{\arraystretch}{1.1}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrr@{}}\toprule
+Measure & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 \\ \midrule
+1. Age & 17,609 &  &  &  &  &  &  &  &  \\
+2. Moderate minutes & 12,013 & 12,031 &  &  &  &  &  &  &  \\
+3. Vigorous minutes & 5,179 & 4,955 & 5,190 &  &  &  &  &  &  \\
+4. Moderate frequency & 16,988 & 11,948 & 5,152 & 17,014 &  &  &  &  &  \\
+5. Vigorous frequency & 16,991 & 11,941 & 5,164 & 16,911 & 17,017 &  &  &  &  \\
+6. Strength frequency & 17,025 & 11,950 & 5,158 & 16,914 & 16,955 & 17,050 &  &  &  \\
+7. Moderate weekly & 16,988 & 11,948 & 5,152 & 17,014 & 16,911 & 16,914 & 17,014 &  &  \\
+8. Vigorous weekly & 16,991 & 11,941 & 5,164 & 16,911 & 17,017 & 16,955 & 16,911 & 17,017 &  \\
+9. Strength twice weekly & 17,025 & 11,950 & 5,158 & 16,914 & 16,955 & 17,050 & 16,914 & 16,955 & 17,050 \\
+\bottomrule\end{tabular*}
+\end{minipage}
+
+\note{Source: NHIS 2024 Sample Adult file. Unweighted counts. Columns use the same numbering as the rows.}
+
+\minorhead{How to read the measures}
+
+Each frequency uses reported times per week. For the numeric frequency measures, the lowest category combines less than weekly and never at zero. Codes 95--99 are excluded. The three indicators are coded 1 when the woman reports the activity at or above the stated threshold and 0 when she reports less. An unknown response stays missing.
+
+The survey year and sex define this sample. Household identifiers, survey weights, strata and sampling units describe the data collection process. The correlations cover age and the activity measures.
+
+The regression predicting the twice-weekly threshold requires three valid frequencies together. Its 16,854 observations are a subset of the women counted in each two-variable comparison.

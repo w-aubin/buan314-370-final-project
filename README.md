@@ -1,39 +1,44 @@
 # Health Club Service and Customer Demand Analysis
 
-BUAN 314-370 | University of San Diego
+**[Read the public report (PDF)](report/static/report.pdf)** · [Download the interactive report](https://raw.githubusercontent.com/w-aubin/buan314-370-final-project/main/docs/index.html)
 
-## Project outputs
+Should the club pilot small-group strength training for women? This BUAN 314–370 project uses the National Health Interview Survey to compare exercise patterns across age groups. The proposed pilot would measure local demand, repeat attendance, costs and renewals.
 
-- [Project proposal](documentation/proposal.md)
-- [AI collaboration prompt log](documentation/prompt_log.md)
-- [NHIS clean-run verification](documentation/nhis_clean_run_verification.txt)
-- [Project postmortem](documentation/postmortem.md) (forthcoming)
-- Static report, interactive report, slides, and recorded presentation (forthcoming)
+The [interactive report](docs/index.html) works offline. On GitHub, choose **Download raw file** and open the saved HTML in a browser. It includes seven charts, the survey year and age explorer, and a downloadable public PDF. The published materials omit the student's name. The course submission is kept separate.
 
-## Business question
+## Reproduce the analysis
 
-Which strength-training programs should a full-service health club prioritize for women across age groups? The operator is considering small-group training and an introduction to weights. NHIS describes activity patterns that can inform that choice. Testing whether a program improves retention requires member outcome data.
+1. Download or clone the repository into a new folder. Script 01 stops if its processed file already exists. Keep any earlier project copy intact.
+2. Save the original CDC Sample Adult ZIPs for [2020](https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2020/adult20csv.zip), [2022](https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2022/adult22csv.zip) and [2024](https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2024/adult24csv.zip) in `data/raw/nhis/` as `adult20csv.zip`, `adult22csv.zip` and `adult24csv.zip`. Keep the archives zipped. The [source register](documentation/data_provenance.md) includes SHA-256 checksums.
+3. Use R with the survey and ggplot2 packages. The independent replication used R 4.5.0, survey 4.4-2 and ggplot2 3.5.1. The earlier [RStudio verification](documentation/nhis_clean_run_verification.txt) records R 4.6.1, survey 4.5 and ggplot2 4.0.3.
+4. From the project root, run `Rscript --vanilla run_nhis.R`. This creates the combined dataset, analysis tables, figures and chart data locally and refreshes the embedded data in `docs/index.html`. No network connection is needed after obtaining the inputs and packages.
 
-## Reproduce the NHIS analysis
+| Script | Output |
+|---|---|
+| 01 | Append three years with 12 unchanged fields and verify 91,848 rows |
+| 02–04 | Survey-weighted age and activity estimates, predictor screens and duration checks |
+| 05–06 | Original duration model, strength classification, examples and initial plots |
+| 07_group_workouts_by_age | Independent UK age comparison printed to the console |
+| 07_report_figures | Seven initial graphics, age tables, correlation matrix, pair counts and classification data |
+| 08 | Compare candidates for the second duration predictor |
+| 09 | Revised two-predictor models, case predictions and replacement Figures 5 and 6 |
+| 10 | Export chart data and refresh the hand-written offline HTML page |
 
-1. Start with a clean project copy containing `run_nhis.R` and the six files in `scripts/`. Script 01 stops if the combined processed file already exists.
-2. Put `adult20csv.zip`, `adult22csv.zip`, and `adult24csv.zip` in `data/raw/nhis/`. Leave them zipped.
-3. Use R with the `survey` and `ggplot2` packages installed. The linked verification log records the versions used.
-4. Open a terminal in the project root and run `Rscript run_nhis.R`.
+Both scripts numbered 07 are retained under their existing names. The runner calls each once. The duration model in script 09 supersedes the preliminary model in script 05. The strength classification model remains unchanged.
 
-| Script | What it produces |
-| --- | --- |
-| `01_harmonize_nhis.R` | Combined 2020, 2022, and 2024 NHIS adult data |
-| `02_nhis_age_tables.R` | Age-group estimates for women and men and the differences between them |
-| `03_nhis_activity_tables.R` | Activity-group tables for all adults and for women |
-| `04_nhis_screens.R` | Predictor screening and activity-duration tables |
-| `05_nhis_models.R` | Duration models, prediction checks, strength-training classification, and case predictions |
-| `06_nhis_figures.R` | Activity-duration, predicted-versus-actual, and residual plots |
+## Rebuild the public PDF
 
-## Verification
+The [LaTeX source](report/static/main.tex) and seven figure PDFs are in `report/static/`. To refresh them after running R, use the PDFs from `output/figures/report_R/` for Figures 1–4 and 7 and the two files in `output/figures/duration_update/` for Figures 5 and 6. Keep their names when copying them to `report/static/figures/`. Compare the tables and prose with the generated results before recompiling.
 
-The clean run combined 91,848 records across three survey years, with 12 selected columns and zero duplicate year-household IDs. The combined dataset and nine table files matched the saved R objects. All three PNGs matched byte for byte.
+Compile main.tex in Overleaf with pdfLaTeX and BibTeX or run pdfLaTeX, BibTeX and pdfLaTeX twice more from that directory. Save the public PDF as `report/static/report.pdf`. Run `Rscript scripts/10_interactive_data.R` from the project root to refresh the PDF attachment. Only use the public version in this repository.
 
-## AI-use disclosure
+## Documentation
 
-ChatGPT assisted with project organization, R code, troubleshooting, and reproducibility checks. The student ran the scripts in RStudio and verified the rebuilt outputs. The prompt log documents the collaboration.
+- [Original project proposal](documentation/proposal.md) and [data audit](documentation/data_audit.md)
+- [Codebook](documentation/codebook.md), [wrangling log](documentation/wrangling_log.md) and [model expectations](documentation/expectations.md)
+- [Interactive plan](documentation/interactive_plan.md), [data notes](documentation/interactive_data_notes.md) and [reader checks](documentation/interactive_checks.md)
+- [Prompt log](documentation/prompt_log.md) and [student-authored postmortem](documentation/postmortem.md) (pending)
+
+## AI use
+
+The student selected the predictors and developed the interpretations and recommendations. ChatGPT assisted with code, debugging, editing, LaTeX, web development and verification. Earlier draft graphics and correlation tables used Python. All report figures and correlation tables were regenerated in R. The student verified the outputs in RStudio and supplied the figure PDFs.

@@ -1,0 +1,47 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.84in,top=.82in,bottom=.87in,headheight=16pt,headsep=15pt]{geometry}
+\usepackage{graphicx,booktabs,tabularx,array,xcolor,caption,fancyhdr}
+\usepackage{amsmath}
+\definecolor{ink}{HTML}{173545}
+\definecolor{accent}{HTML}{1C6864}
+\definecolor{muted}{HTML}{475E68}
+\usepackage[colorlinks=true,allcolors=accent,pdfauthor={BUAN 314},pdftitle={Should the club pilot small-group strength training for women?}]{hyperref}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt plus 1pt}
+\raggedbottom
+\setlength{\emergencystretch}{1em}
+\linespread{1.075}
+\captionsetup{hypcap=false,font=small,labelfont={bf,sf,color=accent},labelsep=period,justification=raggedright,singlelinecheck=false}
+\renewcommand{\arraystretch}{1.2}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{muted}Health club service and customer demand}
+\fancyhead[R]{\sffamily\small\color{muted}BUAN 314--370}
+\fancyfoot[L]{\sffamily\small\color{muted}Business analytics\quad /\quad Public edition}
+\fancyfoot[R]{\sffamily\small\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\newcommand{\major}[1]{\section*{\sffamily\color{ink}#1}}
+\newcommand{\minorhead}[1]{\subsection*{\sffamily\color{accent}#1}}
+\newcommand{\note}[1]{{\footnotesize\color{muted}#1\par}}
+\newcommand{\newpagepart}{\clearpage}
+% Add the verified public URL here after GitHub Pages deployment, for example with \url{...}.
+\newcommand{\interactiveLink}{Open the accompanying \texttt{index.html} in a browser.}
+
+\begin{document}
+\input{sections/title-summary}
+\input{sections/business}
+\input{sections/data}
+\input{sections/preparation}
+\input{sections/exploration}
+\input{sections/models}
+\input{sections/recommendations}
+\input{sections/limitations}
+\input{sections/next-steps}
+\newpagepart
+\nocite{nhis,ukactive,beauchamp,project}
+\bibliographystyle{unsrt}
+\bibliography{references}
+\input{sections/codebook}
+\input{sections/wrangling}
+\input{sections/ai-use}
+\end{document}

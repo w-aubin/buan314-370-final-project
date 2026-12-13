@@ -1,0 +1,25 @@
+\newpagepart
+
+\major{Appendix B. Data preparation and verification log}
+
+The clean run combined the original adult ZIP files for 2020, 2022, and 2024. Selecting 12 fields changed the width of the dataset and retained every source record. No filters, recodes, or imputations were applied during the append. Subsequent analysis-specific exclusions did not change the combined file.
+
+\setcounter{table}{0}\renewcommand{\thetable}{B\arabic{table}}
+\renewcommand{\theHtable}{appendixB.\arabic{table}}
+
+\begin{minipage}{\linewidth}
+\captionof{table}{Records available at successive frequency screens}\label{tab:B1}
+\small\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrr@{}}\toprule
+\textbf{Adult records} & \textbf{2020} & \textbf{2022} & \textbf{2024} \\ \midrule
+Source adult file & 31,568 & 27,651 & 32,629 \\
+Valid strength frequency & 30,525 & 26,553 & 31,510 \\
+Also valid on both aerobic frequencies & 30,102 & 26,257 & 31,109 \\
+Lost at second screen & 423 & 296 & 401 \\
+Women with all three valid & 16,260 & 14,335 & 16,854 \\
+\bottomrule\end{tabularx}
+\end{minipage}
+\note{Source: NHIS activity-group joint-sample output. The women's age table and the duration model used different eligibility rules, as shown in Table 1.}
+
+The original six NHIS scripts ran successfully in a clean copy under R 4.6.1 with survey 4.5 and ggplot2 4.0.3. The combined dataset and nine table files matched the saved R objects. All three PNG files matched the original hashes. The separate UK comparison used the seven published attendance shares in the group-workout table.
+
+The author ran scripts 07 and 09 in RStudio. Script 07 produced Figures 1--4 and 7. After the author selected vigorous exercise frequency as the second predictor, script 09 produced Figures 5 and 6 and confirmed that all 13,795 fitted values matched the annual equations. The 2024 model included 4,929 women with valid responses for both durations and vigorous frequency.
