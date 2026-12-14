@@ -53,3 +53,9 @@ Both durations must be between 1 and 720 minutes per session. The 67 additional 
 ## Step 10 | Interactive views
 
 The [interactive data notes](interactive_data_notes.md) document the input and output counts for each view. The export uses repeated-value counts for dense charts. It never includes the household key.
+
+## Step 11 | Eligibility checks for the exploration plan
+
+The combined file retains 91,848 rows. Script 11 uses the existing annual survey designs and eligibility rules. No source values or stored records changed. The 2024 sample of 17,639 women gave 17,609 valid ages, 17,050 valid strength responses, 16,911 valid pairs of aerobic frequencies and 17,025 valid age–strength pairs. These are separate eligibility checks.
+
+Requiring both aerobic responses in addition to strength reduced the 2024 count from 17,050 to 16,854. Of the 196 excluded, 53 met the threshold. The same check reduced 16,481 to 16,260 in 2020 and 14,477 to 14,335 in 2022. The [response comparison](../output/tables/eda_11.csv) records the changes in weighted estimates. The detailed 55+ breakdown in question 2 changes only the display. The original five age bands still define the report comparisons.

@@ -1,0 +1,4 @@
+"Year","Age_Group","Met_Threshold","Unweighted_Percent","Weighted_Percent","Standard_Error_PP","CI_Lower","CI_Upper","Highlight","N","Change_from_2020_pp","Under_30"
+2020,"55+",1801,20.8812,19.4985,0.6356,18.25,20.747,TRUE,8625,0,FALSE
+2022,"55+",1589,21.5838,20.4051,0.5485,19.3277,21.4825,TRUE,7362,0.906600000000001,FALSE
+2024,"55+",1976,22.424,22.0228,0.5537,20.9353,23.1103,TRUE,8812,2.5243,FALSE

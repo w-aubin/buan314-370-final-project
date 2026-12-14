@@ -251,3 +251,28 @@ The original UK report link redirected to an unrelated landing page. ChatGPT upd
 **Constraints.** Keep the named class submission separate, retain dated feasibility notes, and preserve the distinction between national exercise patterns and the local evidence needed to evaluate retention.
 
 **Verification.** The two final Overleaf corrections concerned the Table 7 reference and the prompt-log wording. The 169 checked numerical entries matched the R outputs. ChatGPT checked the sample sizes and correlations, documented ten passes and one concern in documentation/proposal.md, and linked the scorecard and three business questions from the README. The student approved the assessment after the analysis. No changes were made to the survey data, code, models or public reports.
+
+## December 13, 2026 | Part 6 retrospective review
+
+**Context.** After approving the scorecard, the student discussed the twelve exploration questions. These entries summarize the review in order. The earlier results were already available.
+
+**Request.** Document the student's recollections and findings, check the numbers in R and prepare the plan, script and tables for review.
+
+**Constraints.** Keep the timing explicit, distinguish weighted estimates from sample counts and preserve the separate private report. Do not infer demand, profitability or long-term exercise habits from cross-sectional associations.
+
+| Question | Student input and follow-up | Check |
+|---|---|---|
+| 1 | Expected 30% or less and considered time and confidence as possible barriers. | Checked weighted participation among women. |
+| 2 | Expected ages 25–44 to lead and questioned the breadth of the 55+ group. | Compared the original bands with a supplementary breakdown. |
+| 3 | Distinguished all women from women doing weekly aerobic activity. | Checked both denominators. |
+| 4 | Expected participation to decline with age and favored adjustable difficulty. | Compared five estimates and intervals. |
+| 5 | Expected an increase and discussed population growth and health awareness. | Separated the number of participants from their share. |
+| 6 | Questioned changes in age-group composition. | Compared ranks in three separate samples. |
+| 7 | Expected vigorous only to lead and asked how the combined group was defined. | Checked the two survey questions and the four mutually exclusive groups. |
+| 8 | Expected a stable gap and considered programs serving active members and beginners. | Compared annual percentage-point gaps. |
+| 9 | Clarified the original answer after seeing the two median ages. | Preserved the timing of that clarification. |
+| 10 | Expected a strong negative association and reconsidered the role of age. | Distinguished weekly frequency from the binary threshold. |
+| 11 | Expected a noticeable effect of excluding incomplete responses. | Recalculated the estimates and counted excluded women who met the threshold. |
+| 12 | Selected age and the two frequencies and described the results as a benchmark pending financial evidence. | Compared seven correlations and their pair counts. |
+
+**Verification.** The student replied “yes” when asked to publish the completed plan. Script 11 reproduced the supporting tables and checked the results against the existing R outputs. The runner includes script 11 after the interactive export.

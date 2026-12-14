@@ -29,6 +29,9 @@ output/figures/*
 !output/figures/.gitkeep
 output/tables/*
 !output/tables/.gitkeep
+# Only the twelve reviewed aggregate exploration tables are tracked.
+!output/tables/eda_0[1-9].csv
+!output/tables/eda_1[0-2].csv
 output/interactive/
 *.Rhistory
 *.RData

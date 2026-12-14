@@ -10,7 +10,8 @@ scripts <- c(
   "scripts/07_report_figures.R",
   "scripts/08_duration_screen.R",
   "scripts/09_duration_model.R",
-  "scripts/10_interactive_data.R"
+  "scripts/10_interactive_data.R",
+  "scripts/11_eda_checks.R"
 )
 
 rscript <- file.path(R.home("bin"), if (.Platform$OS.type == "windows") "Rscript.exe" else "Rscript")
@@ -19,4 +20,4 @@ for (script in scripts) {
   status <- system2(rscript, c("--no-restore", "--no-save", script))
   if (status != 0L) stop("Failed at ", script, " (exit code ", status, ")")
 }
-message("PASS: all eleven project scripts finished successfully.")
+message("PASS: all ", length(scripts), " project scripts finished successfully.")

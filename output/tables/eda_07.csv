@@ -1,0 +1,5 @@
+"Year","Weekly_Activity","Met_Threshold","Unweighted_Percent","Weighted_Percent","Standard_Error_PP","CI_Lower","CI_Upper","N","Under_30"
+2024,"Neither",228,4.2553,3.9668,0.3364,3.3063,4.6274,5358,FALSE
+2024,"Moderate only",1818,24.976,24.4902,0.6531,23.2075,25.7729,7279,FALSE
+2024,"Vigorous only",107,45.7265,50.5805,4.2868,42.0956,59.0653,234,FALSE
+2024,"Both",2463,61.8378,62.0259,0.9617,60.1371,63.9147,3983,FALSE

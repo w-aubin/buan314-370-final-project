@@ -56,3 +56,20 @@ In candidates.csv, r_moderate_minutes is the Pearson correlation with the outcom
 Both predictors describe exercise habits that a member could report before an estimate is made. The NHIS data are cross-sectional. No measure of endurance or conditioning is included in the model.
 
 Script 10 reuses these definitions. See the [interactive data notes](interactive_data_notes.md) for the displayed units, counts and grouping rules.
+
+## Step 11 | Exploration tables
+
+[Questions 1–12](eda_plan.md) correspond to the numbers in the CSV filenames. The rows summarize existing measures. No respondent-level variables are added to the stored data.
+
+| Field | Meaning |
+|---|---|
+| N, Total | Unweighted group or pair count and, where shown, the denominator for the share. In question 3, the final two rows are overlapping summaries. |
+| Met, Met_Threshold, Below | Counts meeting or falling below the twice-weekly strength threshold. |
+| Weighted_pct, Weighted_Percent, Below_pct | Annual design-weighted percentages for the indicated outcome or group. CI_low / CI_high and CI_Lower / CI_Upper give 95% limits. |
+| Sample_pct, Unweighted_Percent | Unweighted sample percentages. Question 2 gives two alternative age breakdowns of the same respondents. |
+| Q1, Median, Q3 | Unweighted age quartiles in years. All_ fields use the full valid-age sample. Age 85 includes older ages. |
+| Rank_in_year | Order of the five weighted point estimates, highest first. |
+| Change_from_2020_pp, Both_minus_neither_pp, Complete_minus_full_pp | Percentage-point differences from 2020, between activity groups and between response screens. A repeated difference belongs to the comparison as a whole. |
+| Age_frequency_r, Age_threshold_r, r | Pearson correlations using valid pairs. The age correlations refer to numeric frequency and the binary threshold, respectively. |
+| Never, Less_than_weekly, Coded_zero | Counts for original strength codes 94 and 0 and their combined count in the numeric frequency measure. |
+| Under_30 | TRUE when the row has fewer than 30 contributing observations. |

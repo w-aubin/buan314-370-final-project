@@ -14,6 +14,10 @@ The [interactive report](docs/index.html) works offline. On GitHub, choose **Dow
 
 See the [NHIS viability scorecard](documentation/proposal.md#viability-scorecard) for evidence on all eleven criteria. The club would need local attendance and renewal records to evaluate the pilot.
 
+## Exploration
+
+The [exploration plan and findings](documentation/eda_plan.md) cover twelve questions. The student described the expectations retrospectively. The [numbered tables](output/tables) give counts and estimates for each question. Use the same question number to find the CSV. For example, [Question 12](output/tables/eda_12.csv) compares seven measures with twice-weekly strength training.
+
 ## Reproduce the analysis
 
 1. Download or clone the repository into a new folder. Script 01 stops if its processed file already exists. Keep any earlier project copy intact.
@@ -31,8 +35,11 @@ See the [NHIS viability scorecard](documentation/proposal.md#viability-scorecard
 | 08 | Compare candidates for the second duration predictor |
 | 09 | Revised two-predictor models, case predictions and replacement Figures 5 and 6 |
 | 10 | Export chart data and refresh the hand-written offline HTML page |
+| 11 | Rebuild the twelve aggregate exploration tables and check the counts and correlations against the report |
 
 Both scripts numbered 07 are retained under their existing names. The runner calls each once. The duration model in script 09 supersedes the preliminary model in script 05. The strength classification model remains unchanged.
+
+To rerun just the exploration checks after the full analysis, use `Rscript --vanilla scripts/11_eda_checks.R`. This regenerates the tracked tables in `output/tables/eda_01.csv` through `eda_12.csv`.
 
 ## Rebuild the public PDF
 
