@@ -1,4 +1,7 @@
 # Run from the project root in a clean copy of the project.
+if ("--download" %in% commandArgs(trailingOnly = TRUE)) {
+  source("scripts/download_nhis.R")
+}
 scripts <- c(
   "scripts/01_harmonize_nhis.R",
   "scripts/02_nhis_age_tables.R",

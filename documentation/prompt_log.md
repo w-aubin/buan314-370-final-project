@@ -276,3 +276,11 @@ The original UK report link redirected to an unrelated landing page. ChatGPT upd
 | 12 | Selected age and the two frequencies and described the results as a benchmark pending financial evidence. | Compared seven correlations and their pair counts. |
 
 **Verification.** The student replied “yes” when asked to publish the completed plan. Script 11 reproduced the supporting tables and checked the results against the existing R outputs. The runner includes script 11 after the interactive export.
+
+## December 16, 2026 | Final repository review
+
+| Project request | Action | Verification |
+| --- | --- | --- |
+| Review the collaboration task by task. | Matched the student’s ratings with dated entries in the public log. Compiled an evidence table using recorded inputs, corrections, failed checks and returns to earlier work. | Checked the line references against the December 13 snapshot. Entries may summarize multiple messages. |
+| Check whether the repository link reaches the deliverables. | Checked the live HTML page, the report PDF, the analysis scripts and the documentation. Identified the placeholder task assessment and a manual download step. | The public page matched the repository HTML. Its embedded PDF matched the file in the report folder. |
+| Publish the required project materials. The presentation is no longer a deliverable. | Updated README links, added the public task assessment and evidence, and added an optional R download step for the CDC archives. | Ran the analysis from a clean working directory, checked the three SHA-256 digests and compared the rebuilt HTML and twelve CSVs against the public files. See the [replication check](replication.md). |

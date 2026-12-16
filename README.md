@@ -2,9 +2,11 @@
 
 **[Open the live interactive report](https://w-aubin.github.io/buan314-370-final-project/)** · [Read the public report (PDF)](report/static/report.pdf) · [Download the interactive report](https://raw.githubusercontent.com/w-aubin/buan314-370-final-project/main/docs/index.html)
 
+[Task assessment](documentation/postmortem.md) · [Evidence](documentation/postmortem_evidence.md) · [Prompt log](documentation/prompt_log.md) · [Run the analysis](#reproduce-the-analysis) · [Model results and replication check](documentation/replication.md) · [LaTeX source](report/static/)
+
 Should the club pilot small-group strength training for women? This BUAN 314–370 project uses the National Health Interview Survey to compare exercise patterns across age groups. The proposed pilot would measure local demand, repeat attendance, costs and renewals.
 
-The [interactive report](docs/index.html) works offline. On GitHub, choose **Download raw file** and open the saved HTML in a browser. It includes seven charts, the survey year and age explorer, and a downloadable public PDF. The published materials omit the student's name. The course submission is kept separate.
+The [interactive report](docs/index.html) works offline. On GitHub, choose **Download raw file** and open the saved HTML in a browser. It includes seven charts, the survey year and age explorer, and a downloadable public PDF. The report and interactive page omit the student’s name.
 
 ## Business questions
 
@@ -21,21 +23,33 @@ The [exploration plan and findings](documentation/eda_plan.md) cover twelve ques
 ## Reproduce the analysis
 
 1. Download or clone the repository into a new folder. Script 01 stops if its processed file already exists. Keep any earlier project copy intact.
-2. Save the original CDC Sample Adult ZIPs for [2020](https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2020/adult20csv.zip), [2022](https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2022/adult22csv.zip) and [2024](https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2024/adult24csv.zip) in `data/raw/nhis/` as `adult20csv.zip`, `adult22csv.zip` and `adult24csv.zip`. Keep the archives zipped. The [source register](documentation/data_provenance.md) includes SHA-256 checksums.
-3. Use R with the survey and ggplot2 packages. The independent replication used R 4.5.0, survey 4.4-2 and ggplot2 3.5.1. The earlier [RStudio verification](documentation/nhis_clean_run_verification.txt) records R 4.6.1, survey 4.5 and ggplot2 4.0.3.
-4. From the project root, run `Rscript --vanilla run_nhis.R`. This creates the combined dataset, analysis tables, figures and chart data locally and refreshes the embedded data in `docs/index.html`. No network connection is needed after obtaining the inputs and packages.
+2. Use R 4.5 or later. Install the two additional packages in R with `install.packages(c("survey", "ggplot2"))` if needed. The [replication check](documentation/replication.md) gives the versions and runtime. The earlier [RStudio check](documentation/nhis_clean_run_verification.txt) records a second setup.
+3. From the repository root, run `Rscript --vanilla run_nhis.R --download`. The [downloader](scripts/download_nhis.R) verifies all three public-use NHIS archives against the [source register](documentation/data_provenance.md). It does not overwrite existing inputs. The full run rebuilds the tables, figures and embedded chart data.
+4. Check for the final success message and review [the expected results](documentation/replication.md). The published report PDF is a separate LaTeX build.
 
-| Script | Output |
-|---|---|
-| 01 | Append three years with 12 unchanged fields and verify 91,848 rows |
-| 02–04 | Survey-weighted age and activity estimates, predictor screens and duration checks |
-| 05–06 | Original duration model, strength classification, examples and initial plots |
-| 07_group_workouts_by_age | Independent UK age comparison printed to the console |
-| 07_report_figures | Seven initial graphics, age tables, correlation matrix, pair counts and classification data |
-| 08 | Compare candidates for the second duration predictor |
-| 09 | Revised two-predictor models, case predictions and replacement Figures 5 and 6 |
-| 10 | Export chart data and refresh the hand-written offline HTML page |
-| 11 | Rebuild the twelve aggregate exploration tables and check the counts and correlations against the report |
+For an offline run, first obtain the CDC [2020](https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2020/adult20csv.zip), [2022](https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2022/adult22csv.zip) and [2024](https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2024/adult24csv.zip) archives. Put them in `data/raw/nhis/` under their original names. Leave them zipped. Once the packages and files are in place, run `Rscript --vanilla run_nhis.R`.
+
+### Scripts in run order
+
+[Master script](run_nhis.R) · [All scripts](scripts/) · [Analysis tables](output/tables/) · [Report figures](report/static/figures/)
+
+The combined file is the RDS file in `data/processed/`. Script outputs go under `output/` unless another destination is listed. Base includes the standard R packages.
+
+| Script | Inputs | Output | Packages |
+| --- | --- | --- | --- |
+| download_nhis (optional) | Three CDC archive URLs | Verified ZIPs in `data/raw/nhis/` | Base |
+| 01 | Sample Adult ZIPs | Combined file with 91,848 rows and 12 source fields | Base |
+| 02 | Combined file | Weighted age estimates | survey |
+| 03 | Combined file | Weighted activity group tables | survey |
+| 04 | Combined file | Predictor screens and duration checks | survey |
+| 05 | Combined file | Initial duration and strength models, prediction checks and cases | Base |
+| 06 | Combined file and predictor screens | Three initial PNG figures | ggplot2 |
+| 07_group_workouts_by_age | Published UK values transcribed in script | Age comparison in console | Base |
+| 07_report_figures | Combined file and tables from 02–05 | Seven draft figures and supporting tables under `report_R/` | ggplot2 |
+| 08 | Combined file | Candidate predictors and sample counts in `tables/duration_screen/` | Base |
+| 09 | Combined file and strength model from 05 | Final duration model, predictions and replacement Figures 5 and 6 under `duration_update/` | ggplot2 |
+| 10 | Combined file, model and figure tables, HTML and PDF | Chart JSON and refreshed `docs/index.html` | Base |
+| 11 | Combined file and report tables | Twelve checked exploration CSVs | survey |
 
 Both scripts numbered 07 are retained under their existing names. The runner calls each once. The duration model in script 09 supersedes the preliminary model in script 05. The strength classification model remains unchanged.
 
@@ -52,8 +66,8 @@ Compile main.tex in Overleaf with pdfLaTeX and BibTeX or run pdfLaTeX, BibTeX an
 - [Project proposal and viability scorecard](documentation/proposal.md#viability-scorecard) and [data audit](documentation/data_audit.md)
 - [Codebook](documentation/codebook.md), [wrangling log](documentation/wrangling_log.md) and [model expectations](documentation/expectations.md)
 - [Interactive plan](documentation/interactive_plan.md), [data notes](documentation/interactive_data_notes.md) and [reader checks](documentation/interactive_checks.md)
-- [Prompt log](documentation/prompt_log.md) and [student-authored postmortem](documentation/postmortem.md) (pending)
+- [Prompt log](documentation/prompt_log.md), [postmortem task assessment](documentation/postmortem.md) and [task evidence](documentation/postmortem_evidence.md)
 
 ## AI use
 
-The student selected the predictors and developed the interpretations and recommendations. ChatGPT assisted with code, debugging, editing, LaTeX, web development and verification. Earlier draft graphics and correlation tables used Python. All report figures and correlation tables were regenerated in R. The student verified the outputs in RStudio and supplied the figure PDFs.
+The student selected the predictors and developed the interpretations and recommendations. ChatGPT assisted with code, debugging, editing, LaTeX, web development and verification. Earlier draft graphics and correlation tables used Python. All report figures and correlation tables were regenerated in R. The student verified the outputs in RStudio and supplied the figure PDFs. The student assigned the task ratings. ChatGPT organized the public log evidence, formatted the assessment and checked the replication package.
