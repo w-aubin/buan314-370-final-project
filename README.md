@@ -2,7 +2,7 @@
 
 **[Open the live interactive report](https://w-aubin.github.io/buan314-370-final-project/)** · [Read the public report (PDF)](report/static/report.pdf) · [Download the interactive report](https://raw.githubusercontent.com/w-aubin/buan314-370-final-project/main/docs/index.html)
 
-[Task assessment](documentation/postmortem.md) · [Evidence](documentation/postmortem_evidence.md) · [Prompt log](documentation/prompt_log.md) · [Run the analysis](#reproduce-the-analysis) · [Model results and replication check](documentation/replication.md) · [LaTeX source](report/static/)
+[Postmortem](documentation/postmortem.md) · [Six reflections](documentation/postmortem.md#six-reflections) · [Evidence](documentation/postmortem_evidence.md) · [Prompt log](documentation/prompt_log.md) · [Run the analysis](#reproduce-the-analysis) · [Model results and replication check](documentation/replication.md) · [LaTeX source](report/static/)
 
 Should the club pilot small-group strength training for women? This BUAN 314–370 project uses the National Health Interview Survey to compare exercise patterns across age groups. The proposed pilot would measure local demand, repeat attendance, costs and renewals.
 
@@ -66,8 +66,8 @@ Compile main.tex in Overleaf with pdfLaTeX and BibTeX or run pdfLaTeX, BibTeX an
 - [Project proposal and viability scorecard](documentation/proposal.md#viability-scorecard) and [data audit](documentation/data_audit.md)
 - [Codebook](documentation/codebook.md), [wrangling log](documentation/wrangling_log.md) and [model expectations](documentation/expectations.md)
 - [Interactive plan](documentation/interactive_plan.md), [data notes](documentation/interactive_data_notes.md) and [reader checks](documentation/interactive_checks.md)
-- [Prompt log](documentation/prompt_log.md), [postmortem task assessment](documentation/postmortem.md) and [task evidence](documentation/postmortem_evidence.md)
+- [Prompt log](documentation/prompt_log.md), [postmortem and reflections](documentation/postmortem.md) and [task evidence](documentation/postmortem_evidence.md)
 
 ## AI use
 
-The student selected the predictors and developed the interpretations and recommendations. ChatGPT assisted with code, debugging, editing, LaTeX, web development and verification. Earlier draft graphics and correlation tables used Python. All report figures and correlation tables were regenerated in R. The student verified the outputs in RStudio and supplied the figure PDFs. The student assigned the task ratings. ChatGPT organized the public log evidence, formatted the assessment and checked the replication package.
+The student selected the predictors and developed the interpretations and recommendations. ChatGPT assisted with code, debugging, editing, LaTeX, web development and verification. Earlier draft graphics and correlation tables used Python. All report figures and correlation tables were regenerated in R. The student verified the outputs in RStudio and supplied the figure PDFs. The student assigned the ratings and wrote the reflections. ChatGPT organized the log evidence, provided feedback on drafts, formatted the postmortem and checked the replication package.
